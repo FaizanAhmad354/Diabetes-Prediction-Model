@@ -1,0 +1,925 @@
+Age (in years),Gender,Family Diabetic history,Frequency of junk food consumed,Frequency of Exercise,Smoke/Drugs/Alcohol,Average sleep hours,Weight (in kg),Height (in cm),Any medical history you have (fill NO any if no such) ,How frequent you travel?,Are you Diabetic?
+22,Male,Ancestors(Mother side),Once a week,Rarely,Never,Greater than 8 hours,52,170,NO ANY,Once in a year,0
+20,Male,Ancestors(Father side),3-4 times a week,Few days a week,Never,6-8 hours,75,170,NO,Once in a month,0
+22,Male,Father,Everyday,Few days a week,Sometimes,Greater than 8 hours,68,168,No,Once in six months,0
+22,Male,"Mother, Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Few days a week,Never,6-8 hours,75,171,NO,Once in six months,0
+21,Male,Ancestors(Mother side),3-4 times a week,Rarely,Never,6-8 hours,55,167.64,NO,Once in six months,0
+22,Male,Ancestors(Mother side),Once a week,Few days a week,Never,6-8 hours,100,181,NO,Once in six months,0
+23,Female,Ancestors(Father side),3-4 times a week,Rarely,Never,Less than 6 hours,47,154.94,Na,Once in a month,0
+20,Male,Ancestors(Father side),Once a week,Everyday,Never,6-8 hours,59,175.2,No,Once in a year,0
+23,Male,Ancestors(Mother side),3-4 times a week,Few days a week,Sometimes,Less than 6 hours,63,173.5,No,Once in six months,0
+22,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Rarely,Sometimes,6-8 hours,70,174,No,Very rarely,0
+24,Male,Ancestors(Father side),Everyday,Everyday,Sometimes,Less than 6 hours,67,182.3,No,Once in a year,0
+21,Male,Ancestors(Mother side),3-4 times a week,Rarely,Regular,6-8 hours,74,176.78,No,Once in six months,0
+22,Male,Ancestors(Mother side),Everyday,Everyday,Sometimes,6-8 hours,68,181,No,Once in a year,0
+21,Male,Ancestors(Father side),3-4 times a week,Everyday,Sometimes,6-8 hours,60,177,no,Once in six months,0
+23,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,63,179,No,Once in a year,0
+24,Male,Ancestors(Father side),3-4 times a week,Everyday,Sometimes,Greater than 8 hours,72,183,No,Once in a year,0
+21,Male,Father,Once a week,Rarely,Never,6-8 hours,74,182,No,Once in a month,0
+20,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,58,172,No,Once in a year,0
+21,Male,Ancestors(Father side),Everyday,Few days a week,Sometimes,6-8 hours,79,175,No,Once in six months,0
+20,Male,Mother,3-4 times a week,Everyday,Never,Greater than 8 hours,80,184,No,Very rarely,0
+24,Female,Ancestors(Mother side),3-4 times a week,Rarely,Never,6-8 hours,73,173,NO,Once in a month,0
+20,Male,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Rarely,Never,6-8 hours,73,178,NO,Once in a month,0
+23,Male,Ancestors(Father side),3-4 times a week,Few days a week,Sometimes,Greater than 8 hours,73,176,NO,Once in a month,0
+20,Male,"Father, Ancestors(Father side)",3-4 times a week,Never,Never,Greater than 8 hours,65,180,No,Once in a month,0
+22,Male,Ancestors(Mother side),3-4 times a week,Few days a week,Never,Greater than 8 hours,75,181,No,Once in a month,0
+21,Male,Father,Everyday,Few days a week,Sometimes,Greater than 8 hours,67,172,No,Once in six months,0
+23,Male,Ancestors(Father side),3-4 times a week,Everyday,Never,6-8 hours,75,174,No,Once in a month,0
+20,Male,Father,Once a week,Everyday,Sometimes,6-8 hours,70,175,No,Once in six months,0
+22,Male,Ancestors(Mother side),3-4 times a week,Everyday,Sometimes,6-8 hours,69,181,No,Once in a year,0
+21,Male,Ancestors(Father side),Once a week,Everyday,Never,6-8 hours,77,185,No,Once in six months,0
+24,Male,Ancestors(Mother side),Everyday,Few days a week,Sometimes,Greater than 8 hours,86,178,No,Once in a year,0
+23,Male,"Father, Mother",Everyday,Few days a week,Never,6-8 hours,45,177,NO,Once in six months,0
+24,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,60,170,No,Very rarely,0
+22,Male,Father,Once a week,Everyday,Sometimes,6-8 hours,67,173,NO,Once in a month,0
+23,Male,Ancestors(Father side),Everyday,Rarely,Regular,Greater than 8 hours,90,185,No,Once in a year,0
+23,Male,"Father, Mother",3-4 times a week,Few days a week,Never,6-8 hours,81,175,NO,Once in a month,0
+21,Male,Ancestors(Father side),Everyday,Few days a week,Never,6-8 hours,84,178,NO,Once in a month,0
+22,Male,"Father, Ancestors(Father side)",3-4 times a week,Few days a week,Regular,6-8 hours,68,172,No,Once in a month,0
+21,Male,Father,3-4 times a week,Everyday,Sometimes,Less than 6 hours,80,170,No,Once in a month,0
+24,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,80,179,No,Once in a year,0
+24,Male,"Mother, Ancestors(Mother side)",Once a week,Rarely,Never,6-8 hours,87,175,NO,Once in a month,0
+23,Male,Ancestors(Father side),3-4 times a week,Few days a week,Sometimes,Greater than 8 hours,90,175,No,Once in a year,0
+21,Male,"Father, Ancestors(Father side)",Everyday,Rarely,Never,6-8 hours,56,171,No,Once in six months,0
+23,Male,"Father, Mother",3-4 times a week,Rarely,Never,Greater than 8 hours,77,178,Not any,Once in a month,0
+21,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,73,175,No,Once in six months,0
+24,Male,"Father, Ancestors(Father side)",Once a week,Few days a week,Never,6-8 hours,71,173,no,Once in a month,0
+25,Male,Ancestors(Mother side),Once a week,Few days a week,Sometimes,6-8 hours,60,177,No,Once in six months,0
+24,Male,"Mother, Ancestors(Mother side)",Once a week,Few days a week,Never,Greater than 8 hours,61,176,no,Once in a month,0
+22,Male,Ancestors(Father side),Everyday,Rarely,Never,6-8 hours,82,176,no,Once in a month,0
+24,Male,"Father, Ancestors(Father side)",Once a week,Few days a week,Never,6-8 hours,74,183,no,Once in a month,0
+23,Male,Ancestors(Mother side),3-4 times a week,Everyday,Sometimes,6-8 hours,78,183,never ,Once in six months,0
+25,Male,Ancestors(Father side),3-4 times a week,Everyday,Sometimes,Greater than 8 hours,53,178,No,Once in a year,0
+20,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,59,174,No,Once in six months,0
+21,Male,Ancestors(Father side),Everyday,Rarely,Sometimes,6-8 hours,80,176,No,Once in six months,0
+25,Female,"Mother, Ancestors(Mother side)",Everyday,Rarely,Never,Greater than 8 hours,83,174,No,Once in a month,0
+21,Male,Ancestors(Father side),Everyday,Rarely,Sometimes,6-8 hours,62,158,no,Once in a year,0
+24,Male,"Mother, Ancestors(Mother side)",Once a week,Rarely,Sometimes,Greater than 8 hours,58,170,no,Once in six months,0
+21,Male,Father,3-4 times a week,Few days a week,Sometimes,6-8 hours,64,173,No,Once in six months,0
+52,Female,"Father, Mother, Ancestors(Father side), Ancestors(Mother side)",Once a week,Few days a week,Never,6-8 hours,67,171,thyroid,Once in a month,0
+55,Female,"Father, Mother, Ancestors(Father side), Ancestors(Mother side)",Everyday,Rarely,Never,Less than 6 hours,63,172,hapetitis,Once in a month,1
+62,Male,"Father, Ancestors(Father side)",Everyday,Rarely,Never,6-8 hours,77,179,NO,Once in a month,1
+35,Male,Ancestors(Father side),Once a week,Few days a week,Sometimes,6-8 hours,75,170,No,Once in six months,0
+35,Male,"Father, Mother, Ancestors(Mother side)",3-4 times a week,Few days a week,Never,Less than 6 hours,81,176,NO,Once in a month,0
+39,Male,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,6-8 hours,60,168,No,Once in six months,0
+77,Male,"Father, Ancestors(Father side)",Everyday,Everyday,Never,6-8 hours,82,181,Blood Pressure,Once in a month,0
+67,Female,Ancestors(Father side),3-4 times a week,Never,Regular,6-8 hours,66,173,No,Once in six months,0
+49,Male,"Father, Ancestors(Father side)",3-4 times a week,Never,Sometimes,6-8 hours,71,173,piles,Once in a month,0
+34,Male,"Father, Mother, Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Few days a week,Never,6-8 hours,85,181,no,Once in a month,0
+50,Female,Father,Once a week,Rarely,Never,Greater than 8 hours,100,174,High glucose level,Once in six months,1
+35,Male,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,6-8 hours,67,170,No,Once in six months,1
+29,Male,Mother,Once a week,Few days a week,Never,6-8 hours,74,172,No,Once in a month,0
+48,Male,Father,Occasionally/ Holidays/ Never,Rarely,Sometimes,Greater than 8 hours,80,173,NO,Once in a year,1
+45,Male,Ancestors(Father side),Once a week,Few days a week,Sometimes,6-8 hours,74,178,No,Once in a year,0
+34,Male,"Father, Mother",3-4 times a week,Few days a week,Never,6-8 hours,84,182,No,Once in six months,0
+74,Male,"Father, Mother, Ancestors(Father side), Ancestors(Mother side)",Once a week,Never,Regular,6-8 hours,76,179,No,Once in six months,1
+73,Female,"Mother, Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,78,175,Migraine,Once in six months,1
+39,Female,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,Greater than 8 hours,79,178,no,Once in six months,0
+49,Female,"Mother, Ancestors(Mother side)",Once a week,Rarely,Sometimes,6-8 hours,83,177,no,Once in six months,1
+43,Female,"Father, Ancestors(Father side)",3-4 times a week,Never,Sometimes,6-8 hours,82,175,no,Once in six months,1
+60,Male,Father,Occasionally/ Holidays/ Never,Few days a week,Never,Greater than 8 hours,80,175,No,Once in six months,1
+40,Male,Father,Once a week,Few days a week,Sometimes,6-8 hours,68,162,NO,Once in six months,1
+45,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,90,170,BP,Once in six months,1
+48,Male,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Sometimes,6-8 hours,150,184,blood pressure,Once in six months,1
+45,Female,Ancestors(Mother side),Once a week,Rarely,Never,Greater than 8 hours,95,176,Hypertension,Once in six months,1
+55,Female,Ancestors(Mother side),3-4 times a week,Rarely,Sometimes,Less than 6 hours,88,170,Migraine,Once in six months,1
+46,Male,"Father, Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Rarely,Regular,Greater than 8 hours,145,186,No,Once in a month,1
+39,Male,Ancestors(Mother side),Once a week,Few days a week,Sometimes,6-8 hours,68,175,High BP,Once in a year,1
+43,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,73,176,Bp,Once in a year,1
+21,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Everyday,Regular,6-8 hours,68,183,NO,Once in a year,0
+39,Female,"Father, Mother",Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,47,159,NO,Very rarely,0
+22,Male,Ancestors(Mother side),Once a week,Few days a week,Never,Greater than 8 hours,50,180,No,Once in a month,0
+55,Female,Father,Occasionally/ Holidays/ Never,Never,Never,6-8 hours,55,152,Yes,Very rarely,0
+28,Male,Ancestors(Father side),3-4 times a week,Rarely,Regular,6-8 hours,72,167,No,Once in a year,0
+38,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,80,165,Cholestrol,Once in six months,1
+40,Male,Father,3-4 times a week,Few days a week,Never,6-8 hours,68,152,No,Once in six months,0
+36,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,80,170,No,Once in six months,1
+21,Female,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Never,6-8 hours,58,160,No,Once in six months,0
+28,Male,Father,3-4 times a week,Rarely,Sometimes,Less than 6 hours,65,162,No,Once in a year,1
+60,Female,Father,Occasionally/ Holidays/ Never,Rarely,Never,Greater than 8 hours,65,157,No,Once in a year,1
+20,Male,Mother,3-4 times a week,Few days a week,Never,6-8 hours,59,167,No,Once in six months,0
+36,Female,Mother,3-4 times a week,Rarely,Sometimes,6-8 hours,67,154,No,Once in six months,1
+27,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a month,0
+22,Female,Father,3-4 times a week,Rarely,Sometimes,Less than 6 hours,50,158,No,Once in six months,0
+30,Male,Father,Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,70,162,No,Once in six months,0
+41,Female,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,74,172,No,Once in six months,1
+20,Male,Father,3-4 times a week,Few days a week,Never,6-8 hours,68,180,No,Once in six months,0
+57,Female,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Never,Never,Greater than 8 hours,84,172,NO,Once in a month,1
+57,Male,"Father, Mother",Once a week,Rarely,Sometimes,Less than 6 hours,109,181,NO,Once in six months,1
+25,Male,Mother,3-4 times a week,Rarely,Sometimes,6-8 hours,80,178,No,Once in six months,0
+30,Male,Father,3-4 times a week,Few days a week,Sometimes,6-8 hours,75,170,No,Once in six months,0
+21,Male,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,6-8 hours,80,174,No,Once in six months,0
+21,Male,Father,3-4 times a week,Few days a week,Never,6-8 hours,89,175,No,Once in six months,0
+40,Male,Mother,3-4 times a week,Rarely,Never,6-8 hours,80,165,No,Once in six months,1
+19,Male,Mother,3-4 times a week,Rarely,Sometimes,6-8 hours,70,168,No,Once in six months,0
+24,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,68,180,No,Once in a year,0
+38,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,72,165,No,Once in six months,0
+31,Female,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Never,6-8 hours,87,175,No,Once in six months,0
+20,Male,"Father, Ancestors(Mother side)",3-4 times a week,Rarely,Sometimes,6-8 hours,80,175,No,Once in a month,0
+24,Female,Father,3-4 times a week,Rarely,Never,6-8 hours,57,150,No,Once in six months,0
+38,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,56,172,Thyroid ,Once in a year,1
+21,Male,Mother,3-4 times a week,Rarely,Never,6-8 hours,60,165,No,Once in six months,0
+35,Female,Mother,3-4 times a week,Few days a week,Never,6-8 hours,63,171,Migrane ,Very rarely,1
+23,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,58,171,No,Once in six months,0
+56,Female,Father,Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,63,167,Migrane ,Once in a year,0
+26,Others,Father,Once a week,Rarely,Never,6-8 hours,80,181,No,Once in six months,0
+49,Female,Father,Once a week,Everyday,Never,6-8 hours,72,174,No,Once in a year,0
+25,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,90,177,No,Once in a year,0
+59,Male,Ancestors(Father side),Once a week,Few days a week,Sometimes,6-8 hours,74,179,No,Once in a year,1
+41,Male,Ancestors(Mother side),3-4 times a week,Rarely,Sometimes,Greater than 8 hours,70,176,Migrane ,Once in a year,0
+61,Male,Ancestors(Father side),Once a week,Few days a week,Sometimes,Greater than 8 hours,58,178,Thyroid ,Once in six months,1
+34,Male,Ancestors(Father side),Once a week,Few days a week,Sometimes,6-8 hours,84,181,Never,Once in a year,0
+42,Male,"Mother, Ancestors(Mother side)",Once a week,Rarely,Sometimes,Greater than 8 hours,85,183,bp,Once in a month,1
+56,Male,"Father, Ancestors(Father side)",Everyday,Rarely,Regular,Greater than 8 hours,93,183,bp,Once in six months,1
+24,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,74,170,No,Once in six months,0
+63,Female,Ancestors(Mother side),Once a week,Few days a week,Never,6-8 hours,65,168,No,Once in a year,0
+24,Female,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,62,158,No,Once in six months,0
+27,Male,Ancestors(Father side),Once a week,Everyday,Sometimes,6-8 hours,67,184,No,Once in a year,0
+29,Male,Ancestors(Mother side),3-4 times a week,Few days a week,Sometimes,Greater than 8 hours,61,180,No,Once in a year,0
+51,Female,Father,Once a week,Few days a week,Never,6-8 hours,55,178,High bp,Once in a year,0
+43,Female,Mother,Once a week,Few days a week,Never,6-8 hours,62,171,High BP ,Once in six months,1
+24,Male,Ancestors(Mother side),Once a week,Everyday,Sometimes,Greater than 8 hours,79,187,No,Once in six months,0
+30,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,85,172,No,Once in six months,1
+35,Female,"Father, Ancestors(Father side)",3-4 times a week,Few days a week,Never,6-8 hours,70,164,No,Once in six months,1
+19,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,50,168,No,Once in a month,0
+30,Female,Father,3-4 times a week,Few days a week,Sometimes,6-8 hours,67,159,No,Once in six months,1
+68,Male,"Father, Ancestors(Father side)",3-4 times a week,Never,Sometimes,Less than 6 hours,78,177,No,Once in six months,0
+50,Male,Father,3-4 times a week,Few days a week,Never,6-8 hours,70,172,No,Once in six months,0
+31,Male,Mother,3-4 times a week,Rarely,Never,6-8 hours,75,170,BP,Once in six months,0
+40,Male,Mother,3-4 times a week,Rarely,Sometimes,6-8 hours,60,156,cardiovascular illness,Once in six months,1
+39,Female,Father,3-4 times a week,Rarely,Never,6-8 hours,68,150,No,Once in six months,0
+20,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Never,6-8 hours,65,175,No,Very rarely,0
+25,Male,Ancestors(Mother side),3-4 times a week,Few days a week,Sometimes,Greater than 8 hours,53,175,No,Once in a year,0
+35,Female,Father,Occasionally/ Holidays/ Never,Never,Never,6-8 hours,65,170, thyroid,Once in a year,0
+30,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,80,175,No,Once in six months,0
+20,Female,Mother,3-4 times a week,Rarely,Never,6-8 hours,60,152,No,Once in six months,0
+24,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,65,180,No,Once in six months,0
+40,Male,Father,3-4 times a week,Few days a week,Never,6-8 hours,80,174,No,Once in six months,0
+57,Female,"Mother, Ancestors(Mother side)",3-4 times a week,Never,Never,Greater than 8 hours,83,173,Migraine,Once in six months,1
+24,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,50,165,No,Once in a year,0
+30,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,70,172,No,Once in six months,0
+47,Female,Ancestors(Father side),3-4 times a week,Never,Sometimes,Greater than 8 hours,81,174,Migraine,Once in a month,1
+20,Male,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Regular,6-8 hours,60,175,No,Once in six months,0
+21,Male,"Father, Ancestors(Father side)",3-4 times a week,Few days a week,Never,6-8 hours,82,178,BP,Once in a month,1
+25,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,56,164,No,Once in a month,0
+25,Male,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,6-8 hours,58,171,No,Once in six months,0
+35,Female,"Mother, Ancestors(Mother side)",3-4 times a week,Rarely,Sometimes,6-8 hours,85,172,Thyroid,Once in a month,1
+23,Male,Ancestors(Father side),Once a week,Everyday,Sometimes,6-8 hours,75,179,No,Once in a year,0
+26,Male,Ancestors(Mother side),Once a week,Few days a week,Never,6-8 hours,65,175,No,Once in a year,0
+38,Female,Mother,Everyday,Never,Sometimes,6-8 hours,53,174,No,Once in a year,0
+44,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Never,Never,Greater than 8 hours,53,182,NO,Once in a month,0
+23,Male,"Mother, Ancestors(Mother side)",Everyday,Rarely,Never,6-8 hours,100,163,No ,Once in a month,1
+22,Female,Ancestors(Mother side),Once a week,Everyday,Regular,Less than 6 hours,92,169,NO,Once in a month,0
+24,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,76,178,No,Very rarely,0
+36,Male,Ancestors(Father side),Everyday,Never,Sometimes,Greater than 8 hours,92,155,No,Once in six months,1
+46,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Everyday,Never,6-8 hours,60,163,No ,Very rarely,0
+21,Female,"Father, Mother, Ancestors(Father side)",Everyday,Few days a week,Regular,Less than 6 hours,81,180,No,Once in a year,0
+34,Female,"Father, Ancestors(Father side)",Once a week,Never,Regular,Less than 6 hours,51,179,Heart disease ,Once in six months,1
+38,Male,"Father, Mother",Occasionally/ Holidays/ Never,Rarely,Regular,Less than 6 hours,95,159,Heart disease ,Very rarely,1
+33,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Regular,Greater than 8 hours,97,185,No,Once in a month,1
+45,Female,"Father, Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Never,Sometimes,Greater than 8 hours,67,163,No,Once in a month,0
+30,Male,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,6-8 hours,65,170,No,Once in six months,0
+50,Male,Ancestors(Mother side),Once a week,Few days a week,Sometimes,6-8 hours,58,160,No,Once in a year,1
+25,Female,Father,Once a week,Few days a week,Never,6-8 hours,60,151,No,Once in six months,0
+40,Male,Father,Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,75,172,No,Once in a year,1
+45,Female,"Mother, Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Never,Sometimes,Greater than 8 hours,67,163,No,Once in a month,0
+24,Male,"Father, Mother, Ancestors(Father side)",Once a week,Everyday,Regular,6-8 hours,72,173,No,Once in a month,0
+37,Female,"Father, Mother, Ancestors(Mother side)",Occasionally/ Holidays/ Never,Never,Sometimes,6-8 hours,64,172,No,Once in a month,0
+44,Male,Ancestors(Father side),3-4 times a week,Never,Never,Less than 6 hours,95,171,No,Once in six months,1
+25,Female,"Mother, Ancestors(Father side)",Once a week,Never,Never,Less than 6 hours,70,151,No,Once in a month,0
+31,Female,Father,Occasionally/ Holidays/ Never,Rarely,Regular,Greater than 8 hours,95,167,Thyroid ,Very rarely,1
+41,Male,"Mother, Ancestors(Mother side)",Everyday,Few days a week,Sometimes,Less than 6 hours,95,163,No,Once in six months,1
+37,Female,"Mother, Ancestors(Father side)",3-4 times a week,Few days a week,Sometimes,Less than 6 hours,78,178,No,Once in a month,0
+47,Female,"Father, Mother, Ancestors(Mother side)",3-4 times a week,Everyday,Never,Greater than 8 hours,72,153,No,Once in a month,0
+31,Female,Ancestors(Mother side),Once a week,Rarely,Sometimes,Less than 6 hours,59,166,No,Once in six months,0
+35,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Never,Regular,Greater than 8 hours,62,163,No,Once in a month,1
+24,Male,"Father, Ancestors(Mother side)",Everyday,Few days a week,Never,Less than 6 hours,63,156,No,Once in a month,0
+24,Male,"Mother, Ancestors(Father side)",3-4 times a week,Rarely,Regular,Less than 6 hours,72,177,No,Once in six months,0
+47,Female,"Father, Mother, Ancestors(Father side)",Everyday,Few days a week,Never,Greater than 8 hours,64,150,No,Very rarely,1
+43,Female,"Father, Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Never,Never,Greater than 8 hours,97,183,Heart disease ,Very rarely,1
+38,Female,"Father, Mother, Ancestors(Father side)",Occasionally/ Holidays/ Never,Everyday,Never,Less than 6 hours,92,155,No,Once in a month,1
+41,Female,Ancestors(Mother side),Everyday,Everyday,Never,Greater than 8 hours,78,181,No,Once in a month,1
+42,Male,"Father, Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Sometimes,Less than 6 hours,58,159,No,Once in a month,0
+36,Female,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Sometimes,Greater than 8 hours,67,161,No,Once in a month,0
+30,Female,Father,Everyday,Never,Never,6-8 hours,74,165,No,Very rarely,1
+34,Male,"Father, Mother, Ancestors(Mother side)",Everyday,Rarely,Regular,6-8 hours,67,155,Heart disease ,Once in a month,0
+43,Male,"Father, Ancestors(Father side)",Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,64,179,Heart disease ,Very rarely,0
+35,Male,Mother,Occasionally/ Holidays/ Never,Few days a week,Sometimes,Less than 6 hours,100,181,No,Very rarely,1
+47,Male,"Father, Mother, Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Everyday,Regular,Greater than 8 hours,70,150,Hypertension ,Once in six months,0
+46,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Never,Sometimes,Greater than 8 hours,85,164,No any ,Once in a month,0
+28,Female,"Father, Ancestors(Father side), Ancestors(Mother side)",Once a week,Never,Never,Greater than 8 hours,74,164,Hypertension ,Once in a month,0
+46,Male,"Father, Ancestors(Father side)",Once a week,Few days a week,Regular,Less than 6 hours,55,185,No,Once in a month,0
+32,Female,Mother,Everyday,Everyday,Never,Less than 6 hours,91,181,No,Once in a month,1
+30,Female,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Sometimes,6-8 hours,61,152,No,Once in a month,1
+46,Female,"Mother, Ancestors(Father side)",Occasionally/ Holidays/ Never,Few days a week,Regular,6-8 hours,98,153,No,Once in a month,1
+24,Male,"Father, Ancestors(Father side)",Occasionally/ Holidays/ Never,Everyday,Regular,Greater than 8 hours,65,151,No,Once in a month,0
+34,Male,"Father, Ancestors(Father side)",Everyday,Rarely,Regular,Less than 6 hours,94,157,No,Once in six months,1
+37,Male,"Father, Ancestors(Father side), Ancestors(Mother side)",Everyday,Few days a week,Never,Less than 6 hours,61,176,No,Once in six months,0
+39,Female,"Mother, Ancestors(Father side)",Occasionally/ Holidays/ Never,Few days a week,Regular,Greater than 8 hours,55,159,Heart disease ,Very rarely,0
+41,Male,"Father, Ancestors(Father side)",Once a week,Never,Never,6-8 hours,74,175,No,Very rarely,0
+27,Female,"Father, Mother, Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Regular,Less than 6 hours,52,169,No,Once in a month,0
+43,Female,Mother,Occasionally/ Holidays/ Never,Everyday,Never,Less than 6 hours,83,183,No,Once in a year,1
+20,Female,"Mother, Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,86,171,No,Once in a month,0
+29,Male,Ancestors(Mother side),Everyday,Never,Regular,Less than 6 hours,95,163,Pcod,Once in six months,1
+44,Male,"Father, Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Never,Sometimes,6-8 hours,78,169,No,Once in six months,0
+41,Female,Father,Everyday,Few days a week,Regular,Less than 6 hours,100,184,No,Once in six months,1
+27,Male,"Father, Mother, Ancestors(Mother side)",Everyday,Never,Sometimes,6-8 hours,80,153,No,Very rarely,0
+35,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Regular,Less than 6 hours,75,180,No,Once in six months,0
+32,Female,"Father, Mother, Ancestors(Father side)",Occasionally/ Holidays/ Never,Never,Sometimes,6-8 hours,89,175,Hypertension ,Once in a month,1
+46,Female,"Father, Mother",Occasionally/ Holidays/ Never,Everyday,Never,Less than 6 hours,88,182,PCOD ,Once in a year,0
+35,Male,"Mother, Ancestors(Father side), Ancestors(Mother side)",Everyday,Rarely,Sometimes,Greater than 8 hours,96,179,No,Once in six months,0
+45,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Never,Never,Greater than 8 hours,69,164,No,Very rarely,0
+30,Female,"Father, Ancestors(Father side)",3-4 times a week,Everyday,Never,Less than 6 hours,93,168,Thyroid ,Once in a year,0
+30,Male,"Father, Mother, Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Regular,6-8 hours,67,174,No,Very rarely,1
+30,Male,Mother,Once a week,Never,Sometimes,6-8 hours,65,172,No,Once in six months,0
+22,Female,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,53,160,No,Once in a year,0
+25,Male,Father,3-4 times a week,Rarely,Sometimes,Less than 6 hours,65,170,No,Once in a year,1
+40,Male,"Father, Ancestors(Father side)",Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,75,168,No,Once in six months,1
+35,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,57,160,TB,Once in six months,0
+51,Female,Father,Once a week,Rarely,Never,6-8 hours,63,154,No,Once in a year,1
+21,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,67,178,No,Once in a year,0
+30,Male,"Father, Ancestors(Father side)",3-4 times a week,Few days a week,Sometimes,6-8 hours,75,170,BP,Once in six months,1
+25,Female,Mother,Once a week,Few days a week,Sometimes,6-8 hours,56,150,No,Once in a year,0
+35,Female,Father,3-4 times a week,Rarely,Never,6-8 hours,80,162,No,Once in six months,1
+60,Male,Mother,Occasionally/ Holidays/ Never,Rarely,Sometimes,Greater than 8 hours,65,170,Heart Disease,Once in six months,1
+40,Female,Father,Occasionally/ Holidays/ Never,Never,Never,6-8 hours,61,154,No,Once in six months,0
+30,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,73,165,No,Once in six months,0
+43,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,75,180,No,Once in a year,1
+35,Female,Mother,3-4 times a week,Rarely,Sometimes,6-8 hours,71,160,No,Once in six months,1
+22,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,70,176,No any,Once in six months,0
+30,Male,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Sometimes,6-8 hours,70,175,No,Once in six months,0
+40,Female,Father,Once a week,Few days a week,Never,6-8 hours,59,150,No,Once in six months,0
+35,Female,Father,Once a week,Few days a week,Sometimes,6-8 hours,60,152,No,Once in six months,1
+40,Female,Father,Once a week,Rarely,Never,6-8 hours,58,154,No,Once in a year,1
+42,Male,Ancestors(Mother side),Everyday,Never,Sometimes,6-8 hours,98,159,High blood pressure ,Once in six months,1
+80,Male,Ancestors(Mother side),Everyday,Rarely,Sometimes,Less than 6 hours,71,167,High blood pressure ,Once in a month,1
+58,Female,Ancestors(Father side),Once a week,Everyday,Never,Less than 6 hours,51,165,Pcod ,Once in a year,0
+44,Female,Ancestors(Mother side),Everyday,Never,Regular,6-8 hours,93,179,Thyroid ,Once in a month,1
+62,Female,Father,Everyday,Few days a week,Never,Less than 6 hours,80,177,High blood pressure ,Once in six months,1
+47,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,49,178,No,Once in a year,0
+78,Female,Father,Everyday,Never,Regular,Greater than 8 hours,86,162,No,Once in six months,1
+57,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,66,167,No,Once in six months,1
+28,Female,"Father, Ancestors(Father side)",Once a week,Never,Never,Less than 6 hours,90,156,No,Once in a year,1
+30,Female,Ancestors(Father side),Everyday,Never,Regular,Less than 6 hours,106,185,Thyroid ,Once in a year,1
+38,Female,"Father, Ancestors(Father side)",Everyday,Never,Sometimes,Less than 6 hours,87,173,Thyroid ,Once in a year,1
+72,Female,Mother,Occasionally/ Holidays/ Never,Few days a week,Sometimes,Less than 6 hours,99,184,Pcod,Once in six months,1
+35,Male,Mother,Once a week,Never,Sometimes,6-8 hours,91,167,Pcod,Once in a year,1
+43,Female,Father,Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,87,175,No,Very rarely,1
+63,Female,Mother,3-4 times a week,Rarely,Never,6-8 hours,86,164,High blood pressure ,Once in a month,1
+60,Male,Father,3-4 times a week,Never,Regular,Less than 6 hours,85,169,High blood pressure ,Once in six months,1
+33,Male,Mother,Everyday,Never,Sometimes,6-8 hours,93,160,Heart disease ,Once in six months,1
+71,Female,Ancestors(Mother side),Once a week,Rarely,Regular,6-8 hours,102,183,Thyroid ,Once in six months,1
+39,Female,Ancestors(Mother side),Once a week,Rarely,Regular,Less than 6 hours,65,155,Pcod ,Once in a month,1
+34,Male,"Father, Mother",Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,68,178,No,Once in six months,0
+32,Female,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Sometimes,6-8 hours,106,162,Thyroid ,Once in a year,1
+43,Female,Father,Everyday,Never,Sometimes,Less than 6 hours,97,168,High blood pressure ,Once in a year,1
+39,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,69,190,No,Very rarely,0
+47,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Never,Sometimes,Less than 6 hours,104,189,No,Very rarely,1
+71,Male,Father,Once a week,Rarely,Never,Less than 6 hours,55,188,Thyroid ,Once in a month,1
+56,Female,Mother,Occasionally/ Holidays/ Never,Never,Regular,Less than 6 hours,89,171,High blood pressure ,Very rarely,1
+46,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,86,172,High blood pressure ,Once in a year,0
+34,Male,Father,Once a week,Never,Sometimes,6-8 hours,61,172,Heart disease ,Once in a year,1
+46,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Never,Greater than 8 hours,68,177,Thyroid ,Very rarely,0
+54,Male,Father,Everyday,Rarely,Never,Greater than 8 hours,82,168,Heart disease ,Once in a year,0
+49,Male,Father,3-4 times a week,Rarely,Sometimes,Less than 6 hours,76,189,No,Once in a month,1
+35,Female,Father,Everyday,Never,Sometimes,6-8 hours,84,178,High blood pressure ,Once in a month,1
+44,Male,"Father, Mother",Once a week,Never,Sometimes,6-8 hours,92,178,No,Once in a year,1
+53,Male,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Never,Greater than 8 hours,73,175,Heart disease ,Once in a year,1
+50,Female,Father,Everyday,Few days a week,Sometimes,Less than 6 hours,81,182,High blood pressure ,Very rarely,1
+21,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Never,Regular,6-8 hours,82,175,No,Once in six months,0
+58,Female,Father,Everyday,Never,Never,Less than 6 hours,64,181,Heart disease ,Once in six months,1
+54,Male,Ancestors(Father side),Everyday,Few days a week,Regular,Greater than 8 hours,94,168,Thyroid ,Very rarely,1
+53,Female,Ancestors(Father side),Everyday,Never,Sometimes,6-8 hours,91,179,Thyroid ,Once in a year,1
+60,Male,Mother,3-4 times a week,Never,Never,Less than 6 hours,85,170,No,Once in six months,1
+55,Male,"Father, Mother, Ancestors(Father side), Ancestors(Mother side)",Once a week,Rarely,Never,6-8 hours,87,175,No,Once in six months,1
+62,Female,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Sometimes,6-8 hours,84,172,No,Once in six months,1
+50,Male,"Mother, Ancestors(Mother side)",3-4 times a week,Never,Sometimes,Less than 6 hours,99,184,piles,Once in a year,1
+35,Female,"Father, Mother, Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Few days a week,Regular,Greater than 8 hours,79,179,Thyroid,Once in a month,1
+48,Female,Ancestors(Father side),Everyday,Rarely,Sometimes,6-8 hours,80,173,No,Once in six months,1
+39,Female,Ancestors(Mother side),Once a week,Few days a week,Regular,Less than 6 hours,65,165,Pcod ,Very rarely,1
+51,Female,Ancestors(Mother side),3-4 times a week,Rarely,Never,Less than 6 hours,66,157,No,Once in a month,0
+38,Female,Ancestors(Father side),3-4 times a week,Everyday,Sometimes,Less than 6 hours,72,171,No,Once in a year,1
+27,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Never,Never,Less than 6 hours,68,167,No,Once in a year,0
+70,Male,Father,3-4 times a week,Few days a week,Never,6-8 hours,54,178,No,Once in a year,0
+47,Male,Ancestors(Father side),3-4 times a week,Few days a week,Sometimes,6-8 hours,71,180,No,Once in six months,0
+34,Female,Father,Occasionally/ Holidays/ Never,Rarely,Never,Greater than 8 hours,79,179,No,Once in six months,0
+37,Female,Father,Once a week,Everyday,Never,6-8 hours,71,161,Heart disease ,Once in a year,0
+69,Male,"Father, Ancestors(Mother side)",Everyday,Rarely,Sometimes,6-8 hours,86,154,Thyroid ,Once in a month,1
+23,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,68,173,No,Once in six months,0
+25,Male,Ancestors(Father side),3-4 times a week,Few days a week,Never,6-8 hours,60,175,No,Once in six months,0
+20,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,175,No,Once in six months,0
+37,Male,Ancestors(Father side),Once a week,Few days a week,Sometimes,6-8 hours,75,172,No,Once in six months,0
+25,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,56,160,No,Once in six months,0
+30,Female,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,60,170,No,Once in six months,1
+22,Male,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,Less than 6 hours,70,175,No,Once in six months,0
+24,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,65,170,No,Once in six months,0
+21,Male,Mother,3-4 times a week,Few days a week,Never,6-8 hours,61,174,No,Once in six months,0
+25,Male,Father,3-4 times a week,Few days a week,Never,6-8 hours,68,172,No,Once in six months,0
+30,Female,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,49,152,No,Once in six months,0
+25,Male,Mother,Once a week,Rarely,Never,6-8 hours,68,174,No,Once in six months,0
+44,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,70,165,No,Once in six months,0
+28,Male,Ancestors(Father side),Once a week,Few days a week,Sometimes,6-8 hours,61,168,No,Once in six months,0
+20,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a year,0
+40,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,75,172,No,Once in six months,0
+50,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,60,174,No,Once in six months,0
+40,Male,"Father, Ancestors(Father side)",Everyday,Rarely,Sometimes,6-8 hours,60,175,No,Once in six months,0
+60,Male,Father,Once a week,Rarely,Never,6-8 hours,71,176,No,Once in six months,1
+45,Female,Father,3-4 times a week,Few days a week,Never,6-8 hours,67,160,No,Once in six months,0
+60,Female,Father,Once a week,Everyday,Never,6-8 hours,62,154,No,Once in six months,0
+25,Male,Father,Once a week,Rarely,Never,6-8 hours,65,170,No,Once in six months,0
+51,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,65,175,No,Once in six months,1
+22,Female,Father,3-4 times a week,Few days a week,Never,6-8 hours,65,160,No,Once in a month,0
+40,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,70,175,No,Once in six months,1
+25,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Never,6-8 hours,65,180,No,Once in six months,0
+20,Male,Father,Once a week,Rarely,Never,6-8 hours,67,180,No,Once in six months,0
+24,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,59,162,No,Once in six months,0
+40,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,75,170,No,Once in six months,0
+20,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,62,180,No,Once in six months,0
+30,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,60,170,No,Once in six months,0
+20,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,60,172,No,Once in a year,0
+25,Female,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,67,170,No,Once in a year,0
+52,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,89,170,No,Once in six months,1
+25,Male,Ancestors(Father side),Once a week,Few days a week,Never,6-8 hours,60,165,No,Once in six months,0
+40,Female,Father,Once a week,Few days a week,Never,6-8 hours,50,152,No,Once in a year,1
+25,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,67,159,No,Once in a year,0
+40,Female,Father,Once a week,Rarely,Never,6-8 hours,59,160,No,Once in six months,0
+30,Male,Ancestors(Father side),Once a week,Few days a week,Never,6-8 hours,80,175,No,Once in six months,0
+25,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,60,162,No,Once in six months,0
+52,Female,Father,3-4 times a week,Rarely,Never,6-8 hours,80,174,No,Once in a year,1
+20,Female,Mother,Once a week,Never,Never,6-8 hours,54,152,No,Once in six months,0
+25,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,65,170,No,Once in six months,0
+25,Female,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,60,154,No,Once in six months,0
+30,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,56,165,No,Once in six months,0
+25,Female,Father,Once a week,Rarely,Never,6-8 hours,60,152,No,Once in a year,0
+28,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,64,172,No,Once in a year,0
+40,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,70,174,No,Once in a year,1
+50,Female,Father,Once a week,Rarely,Never,6-8 hours,60,157,No,Once in a year,1
+33,Male,Ancestors(Father side),Once a week,Few days a week,Never,6-8 hours,65,170,No,Once in a year,0
+40,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,70,168,No,Once in a year,1
+25,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a year,0
+40,Female,Ancestors(Mother side),Once a week,Rarely,Never,6-8 hours,60,170,No,Once in six months,1
+30,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Never,Greater than 8 hours,65,170,No,Once in six months,0
+34,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,67,170,No,Once in a year,0
+30,Female,Father,Once a week,Rarely,Never,6-8 hours,52,160,No,Once in a year,0
+43,Female,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Sometimes,6-8 hours,68,154,No,Once in a year,1
+40,Male,Mother,Once a week,Rarely,Never,6-8 hours,60,152,No,Once in a year,1
+30,Male,Father,Once a week,Rarely,Never,6-8 hours,65,175,No,Once in a year,0
+25,Male,Father,Once a week,Rarely,Never,6-8 hours,65,172,BP,Once in a year,0
+52,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,64,170,No,Once in a year,1
+20,Male,Ancestors(Mother side),Once a week,Rarely,Never,6-8 hours,54,167,No,Once in a year,0
+28,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,175,No,Once in a year,0
+30,Male,Mother,Once a week,Rarely,Never,6-8 hours,64,170,No,Once in a year,0
+60,Male,Father,Once a week,Rarely,Never,6-8 hours,65,170,No any,Once in a year,1
+65,Male,Mother,Once a week,Rarely,Regular,6-8 hours,102,176,No,Once in a year,1
+60,Female,Father,Once a week,Rarely,Never,6-8 hours,70,172,No,Once in a year,1
+29,Male,Ancestors(Father side),Once a week,Everyday,Sometimes,6-8 hours,65,170,No,Once in a year,0
+50,Male,Father,Once a week,Rarely,Never,6-8 hours,75,170,No,Once in a year,1
+28,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,68,170,No,Once in a year,0
+41,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,80,164,No,Once in a year,1
+54,Female,Mother,Once a week,Rarely,Never,6-8 hours,60,174,No,Once in a year,0
+60,Male,Father,3-4 times a week,Rarely,Sometimes,Greater than 8 hours,89,175,No,Once in a year,1
+47,Male,Mother,Once a week,Few days a week,Sometimes,6-8 hours,60,172,No,Once in a year,0
+25,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,75,168,No,Once in a year,0
+30,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,70,174,No,Once in a year,0
+30,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,65,170,No,Once in a year,0
+40,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,60,174,No,Once in a year,0
+40,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in six months,0
+26,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,68,176,No,Once in a year,0
+30,Male,Father,Once a week,Rarely,Never,6-8 hours,65,170,No,Once in a year,0
+30,Female,Ancestors(Mother side),Once a week,Rarely,Never,6-8 hours,57,160,No,Once in a year,0
+43,Female,Mother,Once a week,Rarely,Never,6-8 hours,60,153,No,Once in a year,0
+41,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Never,6-8 hours,80,174,No,Once in a year,1
+25,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,60,170,No ,Once in a year,0
+52,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,65,170,No,Once in a year,0
+30,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in six months,0
+30,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a year,0
+24,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,57,170,No,Once in a year,0
+40,Female,"Father, Ancestors(Father side)",Once a week,Rarely,Never,6-8 hours,80,170,No,Once in six months,0
+29,Male,Mother,Once a week,Few days a week,Sometimes,6-8 hours,75,170,No,Once in a year,0
+60,Male,Father,Once a week,Rarely,Never,6-8 hours,80,170,No ,Once in a year,0
+30,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,80,172,No,Once in a year,1
+54,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,82,170,No,Once in a year,1
+27,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,70,175,No,Once in a year,0
+30,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,67,180,No,Once in a year,0
+25,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,70,165,No,Once in six months,1
+30,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,60,172,No,Once in a year,0
+60,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,56,170,No,Once in a year,0
+56,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,68,170,No,Once in six months,1
+24,Male,Mother,Once a week,Few days a week,Sometimes,6-8 hours,60,174,No,Once in a year,0
+54,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a year,1
+29,Male,Mother,Once a week,Rarely,Never,6-8 hours,65,170,No,Once in a year,0
+25,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a year,0
+30,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a year,0
+40,Female,"Father, Ancestors(Father side)",Once a week,Few days a week,Sometimes,6-8 hours,65,170,No,Once in a year,1
+60,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,168,No,Once in a year,1
+60,Female,Mother,Once a week,Rarely,Regular,6-8 hours,60,160,No,Once in a year,0
+30,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in six months,0
+27,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,60,175,No,Once in a year,0
+30,Male,Father,3-4 times a week,Rarely,Sometimes,6-8 hours,54,170,No,Once in six months,0
+27,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,75,180,No,Once in a year,0
+30,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Never,6-8 hours,65,170,No,Once in a year,0
+30,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,168,No,Once in a month,0
+38,Male,Mother,Once a week,Rarely,Never,6-8 hours,70,175,No,Once in a year,0
+30,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,56,160,No,Once in six months,0
+52,Male,Mother,Once a week,Never,Sometimes,6-8 hours,60,162,No,Once in a year,1
+27,Female,"Father, Ancestors(Father side)",Once a week,Rarely,Never,6-8 hours,65,174,TB,Once in a year,0
+30,Male,Father,Once a week,Rarely,Never,6-8 hours,60,175,No,Once in a year,1
+41,Female,"Mother, Ancestors(Mother side)",Once a week,Rarely,Sometimes,6-8 hours,64,152,No,Once in a year,0
+24,Male,Father,Once a week,Rarely,Never,6-8 hours,61,173,No,Once in six months,0
+60,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,90,175,No,Once in six months,1
+54,Male,Father,Once a week,Rarely,Never,6-8 hours,60,159,No,Once in six months,1
+47,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,64,170,No,Once in six months,0
+22,Male,Mother,3-4 times a week,Rarely,Never,6-8 hours,54,170,No,Once in a year,0
+30,Female,Ancestors(Mother side),Once a week,Rarely,Sometimes,Less than 6 hours,56,170,No,Once in six months,0
+40,Male,Father,Once a week,Rarely,Sometimes,Less than 6 hours,64,174,No,Once in a year,1
+39,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,64,168,Cholestrol,Once in a year,0
+30,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,64,170,No,Once in a year,0
+50,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,74,160,No,Once in a year,1
+20,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,65,173,No,Once in a year,0
+25,Male,"Mother, Ancestors(Mother side)",Once a week,Rarely,Sometimes,6-8 hours,60,175,No,Once in a year,0
+29,Male,Mother,Once a week,Few days a week,Sometimes,6-8 hours,65,172,No,Once in a year,0
+30,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,65,150,No,Once in a year,0
+34,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,55,154,No,Once in six months,1
+40,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,59,157,No,Once in six months,1
+26,Male,"Father, Ancestors(Father side)",Once a week,Few days a week,Sometimes,6-8 hours,66,170,No,Once in six months,0
+30,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,57,160,No,Once in a year,0
+37,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,56,150,No,Once in a year,0
+30,Female,Ancestors(Mother side),Once a week,Few days a week,Sometimes,6-8 hours,65,170,No,Once in six months,0
+28,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,65,170,No,Once in six months,0
+40,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,65,170,No,Once in six months,1
+30,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,63,168,No,Once in a month,0
+56,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,60,154,No,Once in six months,1
+61,Female,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,69,170,No,Once in a month,1
+40,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,70,175,No,Once in six months,1
+47,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a month,0
+27,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Rarely,Never,6-8 hours,45,175,No,Once in six months,0
+22,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,53,170,No,Once in a year,0
+38,Female,Ancestors(Mother side),Once a week,Few days a week,Never,6-8 hours,60,164,BP,Once in a month,0
+37,Female,Ancestors(Mother side),3-4 times a week,Everyday,Never,Greater than 8 hours,80,172,Thyroid,Once in a month,0
+60,Male,Father,Once a week,Rarely,Never,6-8 hours,80,170,No,Once in a year,1
+25,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,60,172,No,Once in six months,0
+28,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,64,175,No,Once in a year,0
+75,Male,"Ancestors(Father side), Ancestors(Mother side)",Everyday,Never,Never,6-8 hours,79,182,BP,Once in a month,0
+50,Female,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,70,175,No,Once in six months,0
+23,Female,"Mother, Ancestors(Mother side)",3-4 times a week,Few days a week,Sometimes,Greater than 8 hours,76,168,No,Once in a month,0
+80,Female,Mother,Once a week,Rarely,Never,6-8 hours,50,152,BP,Once in a year,1
+31,Male,Ancestors(Father side),Once a week,Few days a week,Never,Greater than 8 hours,60,165,No,Very rarely,0
+47,Male,"Father, Ancestors(Father side)",Everyday,Rarely,Sometimes,6-8 hours,78,176,No,Once in a month,1
+40,Female,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,68,157,No,Once in six months,1
+31,Female,"Mother, Ancestors(Mother side)",3-4 times a week,Rarely,Never,6-8 hours,84,174,No,Once in six months,1
+41,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in six months,0
+60,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,175,No,Once in a year,1
+41,Female,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Rarely,Never,6-8 hours,68,175,No,Once in a month,0
+74,Male,"Father, Ancestors(Father side)",Once a week,Few days a week,Never,Less than 6 hours,89,183,No,Once in six months,1
+27,Male,Mother,Once a week,Few days a week,Never,6-8 hours,60,170,No,Once in six months,0
+50,Female,Father,Once a week,Rarely,Never,6-8 hours,61,155,No,Once in six months,1
+40,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,65,170,No,Once in a year,0
+30,Female,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,70,160,No,Once in a year,0
+31,Male,Mother,Once a week,Rarely,Never,6-8 hours,60,175,No,Once in six months,0
+40,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,65,170,BP,Once in a month,1
+45,Male,Mother,Once a week,Rarely,Never,6-8 hours,60,162,No,Once in a year,0
+60,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,75,167,No,Once in a year,1
+70,Female,Father,Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,70,152,No,Once in a year,0
+68,Male,Mother,Once a week,Rarely,Never,Greater than 8 hours,75,174,No,Once in a year,0
+44,Female,Father,Once a week,Rarely,Never,6-8 hours,71,160,Bird flu,Once in a year,0
+60,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Rarely,Sometimes,6-8 hours,70,165,No,Once in a year,1
+61,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Never,Greater than 8 hours,80,172,No,Once in six months,0
+3,Male,"Mother, Ancestors(Mother side)",Occasionally/ Holidays/ Never,Never,Never,6-8 hours,10,20,No,Very rarely,0
+9,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,31,120,No,Once in six months,0
+50,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,70,168,No,Once in a year,1
+25,Male,Ancestors(Father side),Once a week,Few days a week,Never,6-8 hours,60,170,No,Once in a month,0
+40,Male,Ancestors(Mother side),Once a week,Rarely,Never,6-8 hours,70,165,No,Once in six months,0
+70,Male,Ancestors(Father side),Once a week,Rarely,Never,Greater than 8 hours,80,175,No,Once in six months,0
+26,Male,Mother,3-4 times a week,Rarely,Sometimes,6-8 hours,82,168,No,Once in a year,0
+15,Male,"Father, Ancestors(Father side)",3-4 times a week,Rarely,Regular,6-8 hours,68,168,No,Once in a month,0
+51,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,72,170,No,Once in a year,0
+30,Male,Ancestors(Father side),Once a week,Rarely,Never,Less than 6 hours,70,160,No,Once in a year,0
+40,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,67,178,No,Once in a year,1
+29,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,74,150,No,Once in a year,0
+60,Female,Father,Once a week,Rarely,Never,6-8 hours,78,170,No,Once in six months,1
+60,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,61,172,No,Once in six months,1
+30,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,60,170,No,Once in six months,0
+60,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in six months,0
+20,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,54,170,No,Once in a year,0
+52,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,78,160,No,Once in six months,1
+25,Male,Father,Once a week,Rarely,Sometimes,Less than 6 hours,60,170,No,Once in six months,0
+40,Male,Mother,Once a week,Rarely,Never,6-8 hours,61,164,No,Once in a year,1
+31,Male,Mother,Once a week,Rarely,Sometimes,Greater than 8 hours,60,175,No,Once in six months,1
+40,Male,Mother,Once a week,Rarely,Never,Greater than 8 hours,60,172,No,Once in six months,0
+31,Male,Ancestors(Father side),Once a week,Rarely,Never,Greater than 8 hours,70,168,No,Once in six months,0
+48,Male,"Father, Ancestors(Father side)",Once a week,Everyday,Regular,6-8 hours,66,168,No,Once in six months,1
+40,Female,Father,3-4 times a week,Never,Never,Less than 6 hours,100,179,No,Once in a year,1
+51,Female,"Mother, Ancestors(Mother side)",Once a week,Everyday,Sometimes,6-8 hours,67,173,No,Once in six months,0
+63,Male,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Sometimes,Greater than 8 hours,80,175,No,Once in six months,1
+38,Male,"Mother, Ancestors(Mother side)",3-4 times a week,Never,Sometimes,Greater than 8 hours,59,164,Thyroid,Once in six months,1
+38,Female,Ancestors(Mother side),Once a week,Everyday,Never,6-8 hours,62,156,Thyroid ,Once in a year,1
+22,Male,Father,Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,83,173,Hypertension ,Once in a year,0
+36,Male,Ancestors(Father side),Everyday,Never,Never,Less than 6 hours,71,175,Asthama ,Once in a year,1
+37,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Few days a week,Never,Greater than 8 hours,64,167,No,Once in a year,1
+30,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Rarely,Sometimes,6-8 hours,68,170,No,Once in a year,1
+39,Female,Mother,Occasionally/ Holidays/ Never,Rarely,Sometimes,6-8 hours,61,159,Thyroid ,Once in six months,0
+47,Female,"Father, Ancestors(Mother side)",Once a week,Few days a week,Sometimes,6-8 hours,63,158,No,Once in a year,0
+68,Female,Father,Once a week,Few days a week,Never,6-8 hours,72,163,No ,Very rarely,0
+44,Male,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Everyday,Regular,6-8 hours,56,157,Thyroid ,Very rarely,1
+45,Male,Mother,Occasionally/ Holidays/ Never,Rarely,Sometimes,6-8 hours,81,160,No,Very rarely,0
+38,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Few days a week,Sometimes,6-8 hours,70,154,No,Once in a year,0
+64,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,55,169,gestational diabetes,Once in a month,1
+52,Male,Father,3-4 times a week,Few days a week,Never,Greater than 8 hours,91,174,No,Once in a year,1
+35,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Sometimes,Less than 6 hours,45,168,No,Once in a year,0
+49,Male,Ancestors(Mother side),3-4 times a week,Everyday,Never,6-8 hours,84,179,No,Once in six months,0
+35,Female,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,78,174,No,Once in six months,0
+35,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Everyday,Never,Less than 6 hours,83,175,No,Once in six months,0
+45,Female,"Father, Ancestors(Father side)",3-4 times a week,Few days a week,Sometimes,6-8 hours,62,164,No,Once in six months,0
+18,Male,Ancestors(Father side),3-4 times a week,Never,Never,Less than 6 hours,80,168,Arthritics,Once in a month,1
+18,Female,"Mother, Ancestors(Mother side)",3-4 times a week,Rarely,Never,6-8 hours,76,171,No,Once in a month,1
+34,Female,Ancestors(Mother side),Once a week,Rarely,Never,Less than 6 hours,81,160,No,Once in six months,1
+27,Female,Ancestors(Father side),Everyday,Few days a week,Regular,6-8 hours,75,167,Hypertension,Once in a month,1
+46,Female,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Rarely,Regular,Less than 6 hours,73,165,No,Once in six months,0
+29,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,66,165,"PCOS, Hypertension",Once in a month,1
+22,Female,Father,3-4 times a week,Few days a week,Never,6-8 hours,64,157,No,Once in six months,0
+40,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,Less than 6 hours,51,159,No,Once in a year,0
+18,Male,Mother,3-4 times a week,Few days a week,Sometimes,Less than 6 hours,83,184,No,Very rarely,0
+41,Male,Ancestors(Mother side),Once a week,Few days a week,Never,6-8 hours,65,168,No,Once in a month,0
+42,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Sometimes,6-8 hours,83,158,Hypertension ,Once in a year,1
+76,Male,"Father, Mother",Occasionally/ Holidays/ Never,Never,Never,Less than 6 hours,75,167,Asthama ,Once in six months,1
+39,Male,Ancestors(Mother side),Once a week,Rarely,Never,Greater than 8 hours,82,163,No,Once in a year,1
+46,Male,"Mother, Ancestors(Mother side)",3-4 times a week,Few days a week,Never,Less than 6 hours,49,162,Thyroid ,Once in six months,1
+41,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Never,Sometimes,6-8 hours,80,171,Ni,Once in a year,1
+25,Female,Ancestors(Father side),Everyday,Few days a week,Sometimes,Less than 6 hours,90,172,No ,Very rarely,1
+57,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,66,163,No ,Once in six months,1
+52,Male,"Father, Mother",Everyday,Rarely,Sometimes,Greater than 8 hours,79,163,Hypertension ,Once in a month,1
+53,Male,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Never,Never,6-8 hours,61,162,No,Once in a month,0
+29,Male,Ancestors(Father side),3-4 times a week,Few days a week,Never,Less than 6 hours,65,142,No,Very rarely,0
+61,Male,Mother,Once a week,Few days a week,Never,6-8 hours,83,149,Hypertension ,Once in a year,1
+22,Female,Father,Once a week,Few days a week,Never,6-8 hours,76,178,No,Once in a year,0
+50,Female,"Father, Ancestors(Mother side)",Once a week,Never,Never,Less than 6 hours,78,181,No,Very rarely,1
+72,Female,Father,Once a week,Few days a week,Never,Less than 6 hours,87,162,No,Very rarely,1
+38,Male,"Father, Ancestors(Father side)",3-4 times a week,Few days a week,Sometimes,6-8 hours,98,170,No,Once in a year,1
+34,Male,Ancestors(Mother side),3-4 times a week,Few days a week,Never,Less than 6 hours,66,168,No,Very rarely,1
+43,Female,"Father, Mother",3-4 times a week,Few days a week,Never,Less than 6 hours,90,195,No ,Very rarely,1
+34,Female,Ancestors(Father side),Everyday,Rarely,Never,6-8 hours,76,176,PCOS ,Very rarely,1
+20,Female,"Mother, Ancestors(Father side)",3-4 times a week,Never,Sometimes,Greater than 8 hours,51,163,No,Once in six months,0
+42,Male,"Father, Mother",Once a week,Few days a week,Never,6-8 hours,51,155,Gastational Diabetes ,Very rarely,1
+37,Female,Ancestors(Mother side),3-4 times a week,Everyday,Never,Greater than 8 hours,46,148,No,Once in a year,0
+48,Male,"Father, Mother",3-4 times a week,Few days a week,Never,6-8 hours,61,167,No,Once in six months,0
+29,Female,"Father, Ancestors(Mother side)",3-4 times a week,Rarely,Never,6-8 hours,63,157,Cardiac ,Once in a year,1
+63,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Rarely,Sometimes,Greater than 8 hours,61,150,No,Once in a month,1
+31,Female,Father,3-4 times a week,Few days a week,Never,6-8 hours,84,158,PCOS ,Once in six months,0
+37,Male,Father,3-4 times a week,Rarely,Regular,6-8 hours,49,154,No,Very rarely,1
+53,Female,Ancestors(Father side),Everyday,Never,Sometimes,Less than 6 hours,101,81,No ,Once in a month,1
+24,Male,Ancestors(Mother side),3-4 times a week,Rarely,Regular,Less than 6 hours,74,173,Hypertension ,Once in a year,1
+45,Male,"Father, Ancestors(Father side)",3-4 times a week,Never,Never,Greater than 8 hours,69,164,Cardiac ,Once in a year,1
+69,Male,Mother,Once a week,Few days a week,Never,Less than 6 hours,91,179,No,Once in a month,1
+19,Female,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,6-8 hours,55,165,No,Very rarely,0
+44,Male,"Mother, Ancestors(Mother side)",Once a week,Few days a week,Never,6-8 hours,67,156,No,Once in six months,0
+45,Male,Mother,Once a week,Rarely,Sometimes,Greater than 8 hours,87,180,No,Once in six months,1
+52,Female,Father,Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,82,170,PCOS ,Once in six months,1
+24,Male,Mother,Once a week,Rarely,Never,Less than 6 hours,65,154,Cardiac ,Once in six months,1
+23,Female,Ancestors(Father side),Once a week,Few days a week,Never,6-8 hours,102,63,Hypertension ,Once in a month,1
+49,Male,Father,Occasionally/ Holidays/ Never,Everyday,Regular,Greater than 8 hours,55,157,Gastational Diabetes ,Very rarely,0
+62,Male,Mother,Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,75,171,No,Once in six months,0
+38,Female,Ancestors(Father side),3-4 times a week,Never,Never,6-8 hours,50,155,No,Once in six months,0
+42,Female,Ancestors(Mother side),Once a week,Few days a week,Regular,6-8 hours,62,174,"PCOS, Hypertension",Very rarely,1
+22,Female,Ancestors(Mother side),Everyday,Everyday,Never,6-8 hours,90,174,No,Once in six months,1
+34,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,93,180,No,Once in a year,1
+43,Male,Ancestors(Father side),3-4 times a week,Few days a week,Sometimes,6-8 hours,62,157,No,Once in six months,0
+25,Male,"Father, Mother",3-4 times a week,Rarely,Never,6-8 hours,78,173,Hypertension,Once in a year,1
+47,Female,Ancestors(Father side),Everyday,Rarely,Never,6-8 hours,76,166,"PCOS, Hypertension",Once in a month,0
+33,Female,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,Less than 6 hours,81,186,No,Once in six months,1
+37,Female,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Everyday,Never,Less than 6 hours,54,153,No,Once in six months,0
+33,Male,"Mother, Ancestors(Mother side)",3-4 times a week,Few days a week,Sometimes,6-8 hours,66,156,Thyroid,Once in six months,0
+67,Male,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,54,159,No,Once in six months,0
+41,Female,"Father, Ancestors(Father side)",3-4 times a week,Everyday,Never,6-8 hours,58,173,Hypertension,Once in a month,0
+27,Female,"Mother, Ancestors(Mother side)",3-4 times a week,Few days a week,Never,6-8 hours,44,159,hypertension,Once in a month,0
+53,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Never,Never,Greater than 8 hours,77,157,thyroid,Once in a month,0
+24,Male,"Mother, Ancestors(Mother side)",Once a week,Everyday,Never,6-8 hours,78,182,hypertension,Once in a month,1
+44,Female,Ancestors(Father side),3-4 times a week,Few days a week,Never,6-8 hours,77,171,No,Once in a month,0
+18,Male,"Ancestors(Father side), Ancestors(Mother side)",Everyday,Everyday,Never,Less than 6 hours,100,185,No,Once in a month,0
+23,Female,Ancestors(Mother side),Everyday,Everyday,Sometimes,6-8 hours,103,175,No,Once in six months,0
+44,Male,Ancestors(Father side),Once a week,Few days a week,Never,6-8 hours,79,159,thyroid,Once in six months,1
+52,Male,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Never,Never,6-8 hours,55,164,thyroid,Once in six months,1
+46,Male,"Mother, Ancestors(Mother side)",Everyday,Few days a week,Never,Greater than 8 hours,54,151,Hypertension ,Very rarely,1
+45,Female,Mother,3-4 times a week,Never,Never,6-8 hours,70,174,Thyroid ,Once in six months,1
+45,Male,"Mother, Ancestors(Father side)",Everyday,Never,Sometimes,6-8 hours,78,184,No,Very rarely,1
+32,Male,Ancestors(Father side),Once a week,Everyday,Never,6-8 hours,52,151,No,Very rarely,0
+45,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Everyday,Sometimes,6-8 hours,83,170,No,Very rarely,1
+46,Female,"Father, Mother",3-4 times a week,Everyday,Never,Less than 6 hours,82,158,No,Once in a year,1
+31,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Rarely,Sometimes,Less than 6 hours,59,160,Thyroid ,Once in six months,0
+68,Male,"Father, Mother",3-4 times a week,Never,Never,6-8 hours,55,159,No,Once in a year,1
+48,Male,"Father, Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,69,156,No,Very rarely,0
+52,Female,"Mother, Ancestors(Father side)",3-4 times a week,Few days a week,Sometimes,6-8 hours,64,165,No,Very rarely,1
+52,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Never,Never,6-8 hours,61,156,No,Once in six months,0
+44,Female,"Mother, Ancestors(Mother side)",3-4 times a week,Rarely,Sometimes,6-8 hours,53,156,No,Once in a year,0
+40,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Never,Sometimes,6-8 hours,56,169,thyroid,Once in a month,1
+37,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,88,183,hypertension,Once in six months,0
+21,Female,"Father, Mother, Ancestors(Father side)",3-4 times a week,Everyday,Sometimes,6-8 hours,89,176,hypertension,Once in six months,1
+31,Male,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,58,150,thyroid,Once in a month,1
+35,Male,Mother,3-4 times a week,Few days a week,Sometimes,Less than 6 hours,58,157,no,Once in six months,0
+56,Male,Mother,3-4 times a week,Never,Sometimes,Less than 6 hours,71,176,thyroid,Once in six months,1
+46,Male,Ancestors(Mother side),3-4 times a week,Everyday,Sometimes,6-8 hours,61,163,no,Once in six months,0
+18,Female,"Ancestors(Father side), Ancestors(Mother side)",Everyday,Few days a week,Never,6-8 hours,60,177,no,Once in six months,0
+46,Male,Ancestors(Mother side),Once a week,Everyday,Never,6-8 hours,68,171,no,Once in six months,0
+36,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,59,161,No any,Once in a year,0
+32,Female,"Ancestors(Father side), Ancestors(Mother side)",Everyday,Rarely,Never,6-8 hours,58,168,No,Once in six months,1
+50,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,Greater than 8 hours,85,165,Asthma,Once in a month,1
+56,Female,Ancestors(Mother side),Once a week,Few days a week,Regular,6-8 hours,55,160,No,Once in a month,0
+55,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,115,171,"PCOS, Hypertension",Once in six months,1
+30,Female,Ancestors(Mother side),3-4 times a week,Few days a week,Never,6-8 hours,68,154,No,Very rarely,0
+37,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Rarely,Never,Less than 6 hours,72,163,No,Once in six months,1
+46,Male,Father,Everyday,Never,Never,Less than 6 hours,60,166,thyroid,Once in a year,1
+55,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Never,Sometimes,6-8 hours,86,170,No,Once in six months,0
+35,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,69,172,No,Once in six months,0
+39,Male,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,63,153,thyroid,Once in a year,0
+26,Female,Ancestors(Mother side),Everyday,Few days a week,Never,6-8 hours,86,149,cardiac,Very rarely,0
+25,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Sometimes,Less than 6 hours,80,177,No,Once in six months,0
+53,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,90,168,No,Once in a year,1
+60,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Never,Sometimes,Less than 6 hours,56,157,No,Once in a month,0
+40,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Everyday,Sometimes,6-8 hours,84,180,PCOS,Once in a month,1
+56,Male,Father,Once a week,Never,Regular,Less than 6 hours,96,166,Hypertension,Very rarely,1
+47,Male,Ancestors(Mother side),3-4 times a week,Few days a week,Never,Less than 6 hours,71,176,hypertension,Once in a month,0
+32,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,96,185,No,Once in six months,1
+47,Female,Father,3-4 times a week,Rarely,Never,6-8 hours,101,175,"PCOS, Hypertension",Once in six months,1
+63,Female,Ancestors(Father side),Everyday,Never,Never,Less than 6 hours,77,182,No,Very rarely,1
+41,Male,Ancestors(Father side),3-4 times a week,Rarely,Regular,6-8 hours,77,162,No,Very rarely,0
+63,Male,Father,Occasionally/ Holidays/ Never,Rarely,Never,Less than 6 hours,94,174,gestational diabetes,Once in a month,1
+18,Female,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Everyday,Sometimes,6-8 hours,85,171,No,Very rarely,0
+53,Female,"Mother, Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,58,178,thyroid,Once in a month,1
+43,Male,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,54,155,Hypertension,Once in a month,0
+37,Female,Ancestors(Father side),Everyday,Rarely,Never,6-8 hours,73,171,No,Very rarely,1
+43,Female,Ancestors(Mother side),Once a week,Few days a week,Never,Less than 6 hours,79,175,No,Very rarely,0
+18,Male,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,63,171,Thyroid,Very rarely,0
+46,Male,"Mother, Ancestors(Mother side)",Everyday,Few days a week,Never,Greater than 8 hours,54,151,Hypertension ,Very rarely,1
+45,Female,Ancestors(Father side),3-4 times a week,Never,Never,6-8 hours,70,174,Thyroid ,Once in six months,1
+46,Male,"Mother, Ancestors(Father side)",Everyday,Never,Sometimes,6-8 hours,79,184,No,Very rarely,1
+32,Male,Ancestors(Father side),Once a week,Everyday,Never,6-8 hours,52,151,No,Very rarely,0
+45,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Sometimes,6-8 hours,92,170,No,Very rarely,1
+46,Female,"Father, Mother",3-4 times a week,Everyday,Never,Less than 6 hours,82,158,No,Once in a year,1
+31,Female,"Mother, Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Regular,Less than 6 hours,59,160,Thyroid ,Once in six months,0
+68,Male,"Father, Mother",3-4 times a week,Never,Never,6-8 hours,55,159,No,Once in a year,1
+48,Male,"Mother, Ancestors(Father side)",Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,59,156,No,Very rarely,0
+52,Female,"Mother, Ancestors(Father side)",3-4 times a week,Few days a week,Sometimes,6-8 hours,64,165,No,Very rarely,1
+51,Female,Father,3-4 times a week,Never,Sometimes,6-8 hours,71,156,Thyroid ,Once in six months,1
+56,Female,Father,3-4 times a week,Never,Regular,6-8 hours,75,167,No,Once in a year,1
+53,Female,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,50,164,No,Very rarely,0
+58,Female,Father,3-4 times a week,Rarely,Sometimes,Less than 6 hours,88,162,No,Very rarely,1
+30,Female,Ancestors(Father side),3-4 times a week,Few days a week,Never,6-8 hours,84,155,No,Very rarely,1
+55,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,58,159,PCOS ,Very rarely,0
+47,Female,Father,Once a week,Few days a week,Sometimes,6-8 hours,71,172,Hypertension ,Once in a year,1
+53,Male,Father,Once a week,Rarely,Never,6-8 hours,79,170,No,Once in a year,1
+67,Male,Mother,Occasionally/ Holidays/ Never,Never,Regular,Less than 6 hours,66,153,Thyroid ,Very rarely,1
+38,Female,Mother,Once a week,Rarely,Never,6-8 hours,80,165,Thyroid ,Once in a month,1
+31,Female,Father,3-4 times a week,Rarely,Never,6-8 hours,106,179,No ,Once in a year,1
+29,Male,Ancestors(Mother side),3-4 times a week,Everyday,Never,6-8 hours,55,148,PCOS ,Very rarely,0
+30,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Everyday,Never,6-8 hours,64,170,Hypertension ,Once in six months,0
+40,Male,Ancestors(Mother side),3-4 times a week,Everyday,Never,6-8 hours,47,158,No,Very rarely,0
+46,Female,Ancestors(Father side),Once a week,Few days a week,Sometimes,6-8 hours,65,170,Hypertension ,Once in a year,1
+28,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,77,180,No,Once in a month,0
+48,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Sometimes,6-8 hours,45,155,No,Once in a year,0
+44,Male,"Father, Ancestors(Father side)",Once a week,Rarely,Never,6-8 hours,70,168,No,Once in six months,1
+33,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Regular,6-8 hours,45,162,No,Very rarely,0
+42,Female,Ancestors(Mother side),Once a week,Rarely,Regular,Greater than 8 hours,50,165,No,Once in a month,0
+36,Male,"Mother, Ancestors(Mother side)",Once a week,Everyday,Sometimes,6-8 hours,91,175,No,Once in six months,1
+43,Female,Mother,Everyday,Rarely,Never,Less than 6 hours,66,148,No,Very rarely,1
+51,Others,Father,Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,91,180,Thyroid,Very rarely,1
+64,Female,Ancestors(Father side),3-4 times a week,Never,Never,6-8 hours,57,163,No,Once in a year,0
+24,Female,"Father, Ancestors(Father side)",Once a week,Everyday,Never,6-8 hours,66,160,"PCOS, Hypertension",Once in six months,0
+71,Male,"Father, Ancestors(Father side)",Occasionally/ Holidays/ Never,Everyday,Never,Less than 6 hours,62,154,Hypertension,Once in a year,0
+18,Female,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Few days a week,Regular,Less than 6 hours,45,154,No,Once in six months,0
+39,Male,Ancestors(Mother side),Everyday,Few days a week,Never,6-8 hours,100,175,"PCOS, Hypertension",Once in six months,1
+50,Male,"Mother, Ancestors(Mother side)",3-4 times a week,Few days a week,Never,Less than 6 hours,83,165,No,Once in a year,1
+45,Others,Ancestors(Father side),3-4 times a week,Never,Never,6-8 hours,58,152,Thyroid,Once in six months,1
+33,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Few days a week,Never,Greater than 8 hours,61,157,No,Once in six months,0
+39,Female,Father,Everyday,Few days a week,Never,Less than 6 hours,71,162,Asthma,Once in a year,1
+35,Female,Mother,Occasionally/ Holidays/ Never,Rarely,Sometimes,Less than 6 hours,53,181,Thyroid,Once in a year,0
+33,Female,Ancestors(Mother side),Once a week,Few days a week,Never,6-8 hours,65,162,No,Very rarely,1
+53,Others,"Father, Ancestors(Mother side)",3-4 times a week,Never,Regular,6-8 hours,61,162,No,Once in a month,1
+46,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Everyday,Never,Greater than 8 hours,75,173,No,Once in a month,0
+32,Male,Ancestors(Father side),3-4 times a week,Few days a week,Sometimes,6-8 hours,79,175,No,Very rarely,0
+54,Male,"Mother, Ancestors(Mother side)",Once a week,Everyday,Regular,Less than 6 hours,78,171,No,Once in six months,1
+46,Male,Father,3-4 times a week,Everyday,Never,6-8 hours,79,172,No,Once in a month,0
+53,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Never,Sometimes,6-8 hours,68,165,No,Once in a year,1
+50,Male,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Few days a week,Never,6-8 hours,85,171,No,Once in a year,0
+30,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Never,Greater than 8 hours,111,181,No,Once in a year,1
+34,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Regular,6-8 hours,95,176,No,Once in six months,0
+52,Male,"Father, Ancestors(Father side)",3-4 times a week,Few days a week,Regular,6-8 hours,69,162,No,Once in a month,0
+50,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Never,Never,Less than 6 hours,54,153,No,Very rarely,1
+41,Male,Mother,Everyday,Everyday,Sometimes,Less than 6 hours,107,185,No,Once in six months,0
+43,Male,Father,Occasionally/ Holidays/ Never,Rarely,Never,Greater than 8 hours,77,165,"PCOS, Hypertension",Very rarely,1
+59,Female,Father,Once a week,Never,Never,Less than 6 hours,83,165,Hypertension,Very rarely,1
+39,Female,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,79,168,No,Once in a year,0
+49,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Never,Never,Less than 6 hours,87,169,No,Once in six months,1
+39,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,62,163,Thyroid,Once in six months,1
+38,Female,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Few days a week,Never,6-8 hours,83,169,No,Once in a year,0
+57,Female,Father,3-4 times a week,Few days a week,Sometimes,6-8 hours,69,161,Hypertension,Very rarely,0
+53,Female,Mother,3-4 times a week,Rarely,Sometimes,Greater than 8 hours,98,168,No,Very rarely,1
+53,Female,"Father, Ancestors(Father side), Ancestors(Mother side)",Once a week,Never,Never,6-8 hours,57,159,thyroid,Once in a month,1
+60,Female,Mother,3-4 times a week,Few days a week,Never,6-8 hours,86,157,No,Once in six months,1
+42,Female,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Rarely,Never,6-8 hours,75,167,Hypertension,Very rarely,1
+51,Female,Ancestors(Father side),Once a week,Few days a week,Never,6-8 hours,60,162,"PCOS, Hypertension",Very rarely,0
+37,Others,"Mother, Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,77,180,No,Very rarely,0
+46,Female,"Father, Ancestors(Father side)",Once a week,Few days a week,Never,Greater than 8 hours,49,150,Thyroid,Once in six months,1
+40,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Never,Never,Less than 6 hours,87,175,Hypertension,Once in a year,0
+43,Female,"Father, Mother, Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Rarely,Sometimes,Less than 6 hours,90,177,Hypertension,Very rarely,1
+50,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,48,164,No,Very rarely,0
+30,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Sometimes,6-8 hours,68,171,No,Once in a year,0
+71,Female,"Mother, Ancestors(Mother side)",Once a week,Few days a week,Never,6-8 hours,96,162,"PCOS, Hypertension",Once in a month,1
+27,Female,"Father, Ancestors(Mother side)",3-4 times a week,Everyday,Never,Less than 6 hours,78,160,Thyroid,Once in a year,1
+25,Female,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Few days a week,Never,Greater than 8 hours,70,157,Thyroid,Once in six months,0
+58,Male,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Never,Sometimes,6-8 hours,62,165,No,Once in a year,1
+53,Female,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Rarely,Sometimes,6-8 hours,89,172,Hypertension,Very rarely,1
+50,Male,Mother,Once a week,Rarely,Never,6-8 hours,88,174,No,Once in a year,1
+50,Others,"Mother, Ancestors(Mother side)",3-4 times a week,Few days a week,Regular,6-8 hours,66,175,No,Very rarely,0
+41,Others,Ancestors(Father side),3-4 times a week,Never,Never,6-8 hours,74,172,Hypertension,Once in six months,0
+29,Female,Ancestors(Mother side),Everyday,Rarely,Never,Less than 6 hours,42,158,No,Very rarely,1
+43,Female,"Mother, Ancestors(Father side)",Everyday,Everyday,Sometimes,6-8 hours,71,160,Cardiac,Very rarely,1
+32,Female,"Father, Mother, Ancestors(Father side)",3-4 times a week,Rarely,Regular,6-8 hours,84,170,No,Once in a month,1
+55,Female,"Mother, Ancestors(Mother side)",Occasionally/ Holidays/ Never,Rarely,Never,Less than 6 hours,55,153,Hypertension,Once in a month,1
+39,Male,Ancestors(Mother side),Once a week,Everyday,Never,6-8 hours,100,175,No,Once in a year,0
+30,Male,Ancestors(Father side),Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,53,168,Asthma,Once in a year,0
+37,Female,Ancestors(Mother side),3-4 times a week,Few days a week,Regular,6-8 hours,49,161,No,Very rarely,0
+47,Female,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Everyday,Sometimes,6-8 hours,81,172,No,Very rarely,0
+34,Male,"Father, Ancestors(Father side)",3-4 times a week,Never,Sometimes,6-8 hours,90,170,No,Once in a year,1
+30,Female,"Ancestors(Father side), Ancestors(Mother side)",3-4 times a week,Rarely,Never,Less than 6 hours,90,162,No,Once in six months,1
+45,Male,Ancestors(Mother side),Everyday,Rarely,Never,6-8 hours,75,176,Hypertension,Once in a month,0
+45,Female,"Mother, Ancestors(Mother side)",Once a week,Few days a week,Sometimes,6-8 hours,75,160,No,Very rarely,1
+34,Female,"Father, Ancestors(Father side)",3-4 times a week,Few days a week,Sometimes,Less than 6 hours,76,172,Thyroid,Once in a month,1
+35,Female,"Father, Ancestors(Father side), Ancestors(Mother side)",Once a week,Rarely,Never,6-8 hours,73,170,Gestational,Once in a year,1
+45,Female,Ancestors(Mother side),Once a week,Few days a week,Never,Greater than 8 hours,79,168,PCOS,Once in a year,0
+21,Male,Ancestors(Father side),Everyday,Everyday,Never,6-8 hours,83,170,Hypertension,Once in a year,1
+22,Male,"Mother, Ancestors(Mother side)",Everyday,Few days a week,Sometimes,Greater than 8 hours,45,165,No,Once in six months,0
+31,Female,"Ancestors(Father side), Ancestors(Mother side)",Once a week,Rarely,Never,6-8 hours,102,175,No,Very rarely,1
+45,Female,Ancestors(Father side),3-4 times a week,Rarely,Regular,6-8 hours,63,157,No,Very rarely,1
+52,Male,Father,Once a week,Never,Sometimes,6-8 hours,74,146,PCOS ,Once in a month,1
+42,Male,Father,Once a week,Everyday,Never,Less than 6 hours,51,148,Thyroid ,Once in six months,0
+62,Female,Mother,3-4 times a week,Few days a week,Regular,Less than 6 hours,74,165,Hypertension ,Once in a year,1
+38,Male,Mother,Once a week,Rarely,Never,6-8 hours,72,167,No,Once in six months,1
+80,Female,Mother,3-4 times a week,Few days a week,Never,6-8 hours,76,155,PCOS ,Very rarely,1
+50,Female,Mother,Occasionally/ Holidays/ Never,Never,Never,6-8 hours,113,171,No,Very rarely,0
+39,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,Less than 6 hours,51,158,Gastational ,Once in a month,1
+47,Female,Ancestors(Father side),Once a week,Few days a week,Regular,6-8 hours,63,165,No,Once in a year,1
+48,Male,"Father, Mother",Once a week,Few days a week,Never,6-8 hours,72,152,No,Once in a year,1
+38,Male,"Ancestors(Father side), Ancestors(Mother side)",Everyday,Few days a week,Never,6-8 hours,74,159,No,Once in a year,1
+41,Female,Mother,Occasionally/ Holidays/ Never,Never,Regular,6-8 hours,96,165,No,Very rarely,0
+48,Male,"Mother, Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Regular,6-8 hours,70,156,No,Very rarely,0
+40,Others,Ancestors(Mother side),Once a week,Everyday,Never,Greater than 8 hours,63,161,Hypertension ,Very rarely,1
+30,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,88,175,No,Very rarely,0
+40,Male,Father,Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,79,159,Asthama ,Once in a year,1
+35,Male,Ancestors(Mother side),3-4 times a week,Rarely,Never,Greater than 8 hours,90,173,PCOS ,Very rarely,1
+53,Male,Mother,3-4 times a week,Few days a week,Never,6-8 hours,69,153,Cardiac ,Very rarely,0
+44,Male,Mother,Once a week,Never,Never,Greater than 8 hours,90,170,No,Very rarely,0
+24,Male,Mother,3-4 times a week,Few days a week,Never,6-8 hours,102,179,Hypertension ,Very rarely,0
+44,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,65,140,No,Once in six months,0
+47,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Never,Greater than 8 hours,72,156,No,Very rarely,0
+29,Female,Ancestors(Mother side),3-4 times a week,Few days a week,Never,Less than 6 hours,72,170,No,Once in six months,0
+44,Female,Father,3-4 times a week,Never,Never,Greater than 8 hours,70,162,No,Once in a year,1
+42,Female,"Mother, Ancestors(Father side), Ancestors(Mother side)",Once a week,Never,Never,6-8 hours,90,168,No,Once in a year,0
+25,Female,Mother,3-4 times a week,Few days a week,Never,6-8 hours,54,158,No,Very rarely,0
+47,Male,,Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,76,165,Asthama ,Very rarely,0
+49,Female,,3-4 times a week,Rarely,Never,6-8 hours,64,163,No,Very rarely,0
+57,Female,Mother,Occasionally/ Holidays/ Never,Never,Never,6-8 hours,82,176,Hypertension ,Once in a year,1
+56,Male,Father,3-4 times a week,Rarely,Never,6-8 hours,90,167,Hypertension ,Once in a year,1
+22,Female,,3-4 times a week,Few days a week,Sometimes,Less than 6 hours,76,168,No,Very rarely,0
+28,Female,,3-4 times a week,Few days a week,Never,6-8 hours,67,160,Cardiac ,Once in a year,1
+49,Female,Mother,Once a week,Rarely,Regular,Less than 6 hours,49,160,No ,Once in a year,1
+49,Male,Father,3-4 times a week,Everyday,Sometimes,Less than 6 hours,76,160,Thyroid ,Once in six months,1
+49,Female,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,82,168,No,Very rarely,1
+80,Female,Mother,Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,94,160,No,Very rarely,1
+49,Female,,3-4 times a week,Rarely,Never,6-8 hours,68,167,Hypertension ,Once in a year,1
+57,Female,Ancestors(Mother side),3-4 times a week,Everyday,Never,Less than 6 hours,92,185,No,Once in a month,1
+55,Female,,Everyday,Rarely,Never,Greater than 8 hours,81,173,Hypertension ,Very rarely,1
+51,Female,,Occasionally/ Holidays/ Never,Rarely,Never,6-8 hours,88,161,Thyroid ,Once in a month,1
+37,Male,,Once a week,Rarely,Never,6-8 hours,80,177,No,Once in a year,0
+52,Female,,Once a week,Everyday,Regular,6-8 hours,70,160,Hypertension ,Very rarely,0
+31,Female,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,60,144,No,Once in a year,1
+38,Female,,3-4 times a week,Few days a week,Sometimes,6-8 hours,63,154,Hypertension ,Once in six months,0
+35,Male,Father,Once a week,Few days a week,Never,Greater than 8 hours,59,146,No,Very rarely,1
+43,Male,,3-4 times a week,Rarely,Regular,6-8 hours,70,161,Asthama ,Very rarely,1
+74,Female,,Occasionally/ Holidays/ Never,Rarely,Regular,6-8 hours,85,164,No,Once in a year,1
+18,Female,,Everyday,Rarely,Sometimes,6-8 hours,68,174,Thyroid ,Very rarely,0
+51,Female,,Occasionally/ Holidays/ Never,Few days a week,Never,Less than 6 hours,75,168,Hypertension ,Once in a month,0
+38,Female,,3-4 times a week,Rarely,Never,Less than 6 hours,59,162,No,Once in a year,1
+35,Female,Father,3-4 times a week,Few days a week,Never,Less than 6 hours,96,173,No,Very rarely,0
+57,Female,,Occasionally/ Holidays/ Never,Everyday,Sometimes,6-8 hours,37,142,No,Very rarely,0
+42,Female,,Once a week,Everyday,Never,6-8 hours,64,167,No,Once in six months,0
+26,Female,,Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,83,172,No,Very rarely,0
+31,Female,,3-4 times a week,Rarely,Sometimes,Less than 6 hours,76,150,No,Once in a year,1
+51,Male,Ancestors(Father side),3-4 times a week,Rarely,Never,6-8 hours,79,176,No ,Once in a year,1
+31,Male,"Father, Ancestors(Mother side)",Once a week,Rarely,Regular,Greater than 8 hours,65,168,No ,Once in six months,1
+45,Female,"Father, Ancestors(Mother side)",Once a week,Few days a week,Regular,6-8 hours,90,160,Hypertension ,Very rarely,1
+42,Male,,3-4 times a week,Few days a week,Sometimes,Less than 6 hours,55,171,Hypertension ,Once in six months,0
+32,Male,Mother,Everyday,Everyday,Regular,6-8 hours,56,187,Cardiac ,Once in six months,0
+72,Male,Father,3-4 times a week,Few days a week,Regular,6-8 hours,77,166,Hypertension; PCOS ,Once in six months,1
+50,Male,Father,Occasionally/ Holidays/ Never,Rarely,Sometimes,6-8 hours,65,167,No,Very rarely,0
+18,Male,,Everyday,Everyday,Never,6-8 hours,53,160,No,Very rarely,0
+44,Male,,3-4 times a week,Few days a week,Never,6-8 hours,71,156,No ,Very rarely,1
+32,Female,,3-4 times a week,Rarely,Never,6-8 hours,81,173,No,Once in six months,1
+52,Female,Mother,Once a week,Rarely,Sometimes,Greater than 8 hours,56,156,No,Once in a year,0
+30,Male,,Everyday,Never,Never,Less than 6 hours,53,165,No,Once in a year,1
+40,Male,Mother,3-4 times a week,Never,Sometimes,6-8 hours,77,160,No ,Very rarely,1
+49,Female,Mother,Everyday,Rarely,Regular,Less than 6 hours,83,169,No ,Very rarely,1
+54,Male,,Occasionally/ Holidays/ Never,Rarely,Never,Less than 6 hours,72,168,No ,Once in a month,0
+25,Female,,3-4 times a week,Few days a week,Sometimes,6-8 hours,107,175,No,Very rarely,0
+37,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,52,159,No,Once in a month,1
+35,Female,,Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,48,162,No,Once in a year,0
+32,Male,,Once a week,Few days a week,Never,Less than 6 hours,54,155,Cardiac ,Once in six months,0
+66,Female,Ancestors(Father side),Once a week,Never,Never,6-8 hours,66,160,No,Once in six months,1
+47,Male,,3-4 times a week,Few days a week,Never,6-8 hours,77,168,No,Once in a year,1
+24,Female,Mother,3-4 times a week,Few days a week,Never,6-8 hours,73,173,No ,Once in a year,1
+54,Female,,Occasionally/ Holidays/ Never,Rarely,Regular,6-8 hours,68,155,No,Once in a year,0
+71,Male,Father,Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,59,173,Thyroid ,Very rarely,1
+56,Male,,Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,106,178,No,Once in a year,1
+20,Male,,3-4 times a week,Few days a week,Never,6-8 hours,73,169,No,Once in a month,1
+35,Female,,Occasionally/ Holidays/ Never,Everyday,Sometimes,6-8 hours,105,183,No,Very rarely,0
+59,Male,"Father, Ancestors(Father side)",Once a week,Everyday,Never,6-8 hours,168,157,No,Once in six months,0
+32,Female,,Everyday,Rarely,Never,6-8 hours,65,152,No,Once in a year,0
+48,Male,Mother,Once a week,Few days a week,Never,6-8 hours,62,147,Asthama ,Very rarely,1
+52,Female,Mother,Occasionally/ Holidays/ Never,Rarely,Sometimes,6-8 hours,90,179,No,Once in a year,1
+29,Female,,Everyday,Few days a week,Never,Less than 6 hours,85,171,PCOS ,Once in a month,1
+41,Female,,Once a week,Never,Never,6-8 hours,87,164,No,Once in a year,0
+18,Female,,3-4 times a week,Few days a week,Never,6-8 hours,75,167,No,Very rarely,0
+27,Male,,3-4 times a week,Few days a week,Regular,Greater than 8 hours,69,153,No ,Once in a year,0
+38,Male,Ancestors(Father side),Everyday,Never,Never,6-8 hours,91,189,No ,Very rarely,0
+24,Female,,3-4 times a week,Rarely,Regular,6-8 hours,91,166,PCOS ,Once in a year,1
+64,Male,"Ancestors(Father side), Ancestors(Mother side)",Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,62,166,Hypertension ,Once in six months,1
+21,Male,,3-4 times a week,Rarely,Regular,Less than 6 hours,103,172,No,Once in a year,1
+35,Male,,Once a week,Few days a week,Never,Greater than 8 hours,73,169,No,Very rarely,0
+43,Male,Father,Once a week,Few days a week,Never,6-8 hours,52,167,Cardiac ,Once in a month,0
+62,Male,Mother,Occasionally/ Holidays/ Never,Few days a week,Regular,6-8 hours,65,157,No ,Once in six months,1
+21,Female,Ancestors(Father side),3-4 times a week,Everyday,Never,Greater than 8 hours,64,169,PCOS ,Once in six months,0
+58,Male,"Mother, Ancestors(Mother side)",Once a week,Rarely,Never,6-8 hours,101,183,Hypertension ,Once in a year,1
+42,Female,Mother,3-4 times a week,Few days a week,Sometimes,6-8 hours,72,178,Thyroid ,Very rarely,0
+25,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,65,170,No,Once in six months,0
+50,Female,Father,Once a week,Rarely,Never,6-8 hours,68,156,BP,Once in a year,1
+30,Others,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,56,180,No,Once in a year,0
+45,Male,Mother,Once a week,Rarely,Never,6-8 hours,70,165,No,Once in six months,1
+22,Male,Father,Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in six months,0
+60,Female,Father,Once a week,Rarely,Never,6-8 hours,75,170,No,Once in a year,0
+26,Female,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,70,160,No,Once in a year,0
+40,Others,Ancestors(Mother side),Once a week,Rarely,Never,6-8 hours,65,180,No,Once in six months,1
+30,Male,Ancestors(Father side),3-4 times a week,Rarely,Sometimes,6-8 hours,78,167,No,Once in a year,1
+50,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,60,158,No,Once in a year,1
+25,Female,Ancestors(Father side),Once a week,Few days a week,Never,Less than 6 hours,60,175,No,Once in six months,0
+28,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,70,167,No,Once in a month,0
+30,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,67,180,No,Once in six months,1
+60,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,70,165,No,Once in six months,1
+40,Female,"Father, Mother",Once a week,Rarely,Never,Greater than 8 hours,67,156,No,Once in a year,1
+24,Female,"Father, Ancestors(Father side)",Once a week,Rarely,Sometimes,6-8 hours,65,170,No,Once in six months,0
+37,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in six months,0
+34,Male,Ancestors(Father side),Once a week,Few days a week,Never,6-8 hours,75,160,No,Once in six months,1
+50,Female,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,75,154,No,Once in six months,1
+60,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,70,160,No,Once in six months,1
+45,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,60,175,No,Once in a year,1
+25,Female,Mother,Occasionally/ Holidays/ Never,Few days a week,Sometimes,6-8 hours,65,170,No,Once in a year,0
+39,Male,Ancestors(Mother side),Once a week,Few days a week,Never,6-8 hours,70,180,No,Once in six months,1
+22,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,80,175,No,Once in six months,0
+35,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,75,165,No,Once in a year,0
+43,Male,Ancestors(Mother side),Once a week,Few days a week,Sometimes,6-8 hours,78,181,Cancer,Once in six months,0
+31,Male,Father,Once a week,Rarely,Never,6-8 hours,67,180,No,Once in a year,0
+60,Male,"Mother, Ancestors(Mother side)",Once a week,Rarely,Sometimes,6-8 hours,65,172,No,Once in six months,1
+37,Male,Father,Once a week,Rarely,Never,6-8 hours,87,168,Cholestrol,Once in six months,1
+22,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,72,180,No,Once in six months,0
+45,Others,Ancestors(Mother side),Everyday,Rarely,Sometimes,6-8 hours,67,180,No,Once in a year,0
+70,Male,Father,Occasionally/ Holidays/ Never,Never,Never,6-8 hours,60,162,Polio,Once in a year,0
+24,Others,Mother,Once a week,Rarely,Sometimes,6-8 hours,75,170,No,Once in six months,0
+39,Female,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,67,175,No,Once in a year,0
+45,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,56,160,No,Once in six months,1
+25,Male,Mother,Once a week,Rarely,Never,6-8 hours,78,180,No,Once in six months,0
+37,Female,Mother,Once a week,Few days a week,Never,6-8 hours,65,170,No,Once in a year,1
+26,Male,Ancestors(Father side),Once a week,Rarely,Never,6-8 hours,75,170,No,Once in a year,0
+20,Others,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,52,160,No,Once in six months,0
+31,Female,Mother,Once a week,Rarely,Never,6-8 hours,74,170,covid-19,Once in six months,0
+25,Male,Ancestors(Mother side),Once a week,Rarely,Never,6-8 hours,75,162,No,Once in a year,0
+50,Others,Mother,Once a week,Rarely,Never,6-8 hours,60,125,No,Once in a year,0
+28,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,72,170,No,Once in a year,0
+30,Male,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,70,165,heart disease,Once in a year,0
+40,Female,Father,Once a week,Rarely,Sometimes,6-8 hours,70,165,No,Once in a year,0
+25,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,45,190,No,Once in a year,1
+45,Female,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,52,170,No,Once in a year,0
+60,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,70,160,Conjunctivitis,Once in a month,1
+29,Female,Mother,Once a week,Few days a week,Never,6-8 hours,78,170,No,Once in six months,1
+25,Male,Ancestors(Father side),Once a week,Rarely,Regular,6-8 hours,120,180,No,Once in a year,0
+40,Female,Mother,Once a week,Rarely,Never,6-8 hours,76,170,No,Once in six months,1
+49,Female,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,78,175,No,Once in six months,1
+45,Female,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,75,170,BP,Very rarely,1
+50,Others,Ancestors(Mother side),Once a week,Rarely,Never,Less than 6 hours,78,170,No,Once in a year,0
+29,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,75,170,No,Once in six months,0
+37,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,73,178,No,Once in six months,0
+40,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,72,170,Cough,Once in six months,0
+60,Female,Mother,Once a week,Rarely,Never,Less than 6 hours,50,160,No,Very rarely,0
+20,Others,Ancestors(Father side),Once a week,Rarely,Sometimes,6-8 hours,70,175,No,Once in six months,0
+40,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,Greater than 8 hours,70,184,No,Once in six months,1
+50,Male,Mother,Once a week,Rarely,Sometimes,6-8 hours,70,182,No,Once in a year,1
+40,Female,Ancestors(Father side),Occasionally/ Holidays/ Never,Everyday,Never,6-8 hours,78,179,No,Once in a year,1
+26,Male,Ancestors(Mother side),3-4 times a week,Few days a week,Sometimes,Greater than 8 hours,78,170,No,Once in six months,1
+60,Male,Ancestors(Mother side),Occasionally/ Holidays/ Never,Rarely,Sometimes,6-8 hours,74,180,No,Once in six months,0
+49,Male,Ancestors(Father side),Once a week,Few days a week,Sometimes,6-8 hours,60,170,Sugar,Once in a year,0
+40,Female,Ancestors(Mother side),Once a week,Rarely,Sometimes,Greater than 8 hours,75,165,No,Very rarely,1
+50,Male,Ancestors(Mother side),3-4 times a week,Few days a week,Never,6-8 hours,75,180,No,Once in six months,1
+56,Female,Ancestors(Mother side),Occasionally/ Holidays/ Never,Few days a week,Never,6-8 hours,76,170,No,Once in six months,0
+25,Female,Mother,3-4 times a week,Rarely,Sometimes,6-8 hours,71,180,No,Once in a year,0
+30,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in six months,1
+50,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,68,170,No,Once in a year,0
+61,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,60,170,No,Once in a year,0
+50,Female,Mother,Once a week,Rarely,Sometimes,6-8 hours,75,160,No,Once in six months,1
+38,Male,Ancestors(Mother side),Once a week,Rarely,Sometimes,6-8 hours,65,170,No,Once in a year,0

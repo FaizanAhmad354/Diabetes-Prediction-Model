@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Risk Prediction</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1em;
+            opacity: 0.9;
+        }
+
+        .form-section {
+            padding: 40px 30px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .two-columns {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .result-section {
+            display: none;
+            padding: 40px 30px;
+            background: #f8f9fa;
+            text-align: center;
+        }
+
+        .result-section.show {
+            display: block;
+        }
+
+        .result-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+
+        .result-title {
+            font-size: 1.8em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .result-message {
+            font-size: 1.05em;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            white-space: pre-line;
+        }
+
+        .result-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .stat-label {
+            font-size: 0.85em;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .stat-value {
+            font-size: 1.5em;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        .result-positive {
+            color: #e74c3c;
+        }
+
+        .result-negative {
+            color: #27ae60;
+        }
+
+        .back-btn {
+            padding: 12px 30px;
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .disclaimer {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            border-radius: 5px;
+            font-size: 0.85em;
+            color: #856404;
+            text-align: left;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🩺 Diabetes Risk Assessment</h1>
+            <p>Complete the questionnaire below to evaluate your diabetes risk</p>
+        </div>
+
+        <form id="diabetesForm" class="form-section">
+            <!-- Question 1 & 2: Age and Gender -->
+            <div class="two-columns">
+                <div class="form-group">
+                    <label for="age">1. Age (in years)</label>
+                    <input type="number" id="age" name="age" min="1" max="120" required placeholder="e.g., 25">
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">2. Gender</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Others">Others</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Question 3: Family History -->
+            <div class="form-group">
+                <label for="familyHistory">3. Family Diabetic History</label>
+                <select id="familyHistory" name="familyHistory" required>
+                    <option value="">Select family history</option>
+                    <option value="None">None / No family history</option>
+                    <option value="Father">Father</option>
+                    <option value="Mother">Mother</option>
+                    <option value="Ancestors(Father side)">Ancestors (Father side)</option>
+                    <option value="Ancestors(Mother side)">Ancestors (Mother side)</option>
+                    <option value="Father, Mother">Both Parents</option>
+                </select>
+            </div>
+
+            <!-- Question 4: Junk Food -->
+            <div class="form-group">
+                <label for="junkFood">4. Frequency of Junk Food Consumed</label>
+                <select id="junkFood" name="junkFood" required>
+                    <option value="">Select frequency</option>
+                    <option value="Occasionally/ Holidays/ Never">Occasionally / Holidays / Never</option>
+                    <option value="Once a week">Once a week</option>
+                    <option value="3-4 times a week">3-4 times a week</option>
+                    <option value="Everyday">Everyday</option>
+                </select>
+            </div>
+
+            <!-- Question 5: Exercise -->
+            <div class="form-group">
+                <label for="exercise">5. Frequency of Exercise</label>
+                <select id="exercise" name="exercise" required>
+                    <option value="">Select frequency</option>
+                    <option value="Never">Never</option>
+                    <option value="Rarely">Rarely</option>
+                    <option value="Few days a week">Few days a week</option>
+                    <option value="Everyday">Everyday</option>
+                </select>
+            </div>
+
+            <!-- Question 6: Smoking/Drugs/Alcohol -->
+            <div class="form-group">
+                <label for="smoking">6. Smoke / Drugs / Alcohol Consumption</label>
+                <select id="smoking" name="smoking" required>
+                    <option value="">Select option</option>
+                    <option value="Never">Never</option>
+                    <option value="Sometimes">Sometimes</option>
+                    <option value="Regular">Regular</option>
+                </select>
+            </div>
+
+            <!-- Question 7: Sleep -->
+            <div class="form-group">
+                <label for="sleep">7. Average Sleep Hours</label>
+                <select id="sleep" name="sleep" required>
+                    <option value="">Select sleep hours</option>
+                    <option value="Less than 6 hours">Less than 6 hours</option>
+                    <option value="6-8 hours">6-8 hours</option>
+                    <option value="Greater than 8 hours">Greater than 8 hours</option>
+                </select>
+            </div>
+
+            <!-- Question 8 & 9: Weight and Height -->
+            <div class="two-columns">
+                <div class="form-group">
+                    <label for="weight">8. Weight (in kg)</label>
+                    <input type="number" id="weight" name="weight" min="20" max="300" step="0.1" required placeholder="e.g., 70">
+                </div>
+
+                <div class="form-group">
+                    <label for="height">9. Height (in cm)</label>
+                    <input type="number" id="height" name="height" min="100" max="250" step="0.1" required placeholder="e.g., 170">
+                </div>
+            </div>
+
+            <!-- Question 10: Medical History -->
+            <div class="form-group">
+                <label for="medicalHistory">10. Any Medical History</label>
+                <input type="text" id="medicalHistory" name="medicalHistory" required placeholder="e.g., No, Thyroid, Blood Pressure, etc.">
+            </div>
+
+            <!-- Question 11: Travel -->
+            <div class="form-group">
+                <label for="travel">11. How Frequent Do You Travel?</label>
+                <select id="travel" name="travel" required>
+                    <option value="">Select frequency</option>
+                    <option value="Very rarely">Very rarely</option>
+                    <option value="Once in a year">Once in a year</option>
+                    <option value="Once in six months">Once in six months</option>
+                    <option value="Once in a month">Once in a month</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">🔍 Check My Diabetes Risk</button>
+
+            <div class="disclaimer">
+                <strong>⚠️ Medical Disclaimer:</strong> This tool provides risk assessment based on lifestyle factors and is NOT a medical diagnosis. Please consult a qualified healthcare professional for accurate diagnosis, treatment, and medical advice.
+            </div>
+        </form>
+
+        <div class="loading" id="loadingSection">
+            <div class="spinner"></div>
+            <p>Analyzing your health data...</p>
+        </div>
+
+        <div id="resultSection" class="result-section">
+            <div class="result-icon" id="resultIcon">🔍</div>
+            <h2 class="result-title" id="resultTitle">Analysis Complete</h2>
+            
+            <div class="result-stats">
+                <div class="stat-card">
+                    <div class="stat-label">Risk Probability</div>
+                    <div class="stat-value" id="probabilityValue">--%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Risk Level</div>
+                    <div class="stat-value" id="riskLevelValue">--</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Your BMI</div>
+                    <div class="stat-value" id="bmiValue">--</div>
+                </div>
+            </div>
+
+            <p class="result-message" id="resultMessage">Your results will appear here.</p>
+            <button class="back-btn" onclick="resetForm()">📋 Take Another Assessment</button>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('diabetesForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = {
+                age: document.getElementById('age').value,
+                gender: document.getElementById('gender').value,
+                familyHistory: document.getElementById('familyHistory').value,
+                junkFood: document.getElementById('junkFood').value,
+                exercise: document.getElementById('exercise').value,
+                smoking: document.getElementById('smoking').value,
+                sleep: document.getElementById('sleep').value,
+                weight: document.getElementById('weight').value,
+                height: document.getElementById('height').value,
+                medicalHistory: document.getElementById('medicalHistory').value,
+                travel: document.getElementById('travel').value
+            };
+
+            // Show loading, hide form
+            document.querySelector('.form-section').style.display = 'none';
+            document.getElementById('loadingSection').classList.add('show');
+
+            await predictDiabetes(formData);
+        });
+
+        async function predictDiabetes(data) {
+            try {
+                const response = await fetch('http://localhost:5000/api/predict', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                if (!response.ok) {
+                    throw new Error('Prediction failed');
+                }
+
+                const result = await response.json();
+                
+                // Hide loading
+                document.getElementById('loadingSection').classList.remove('show');
+                
+                // Show results
+                displayResult(result);
+
+            } catch (error) {
+                console.error('Error:', error);
+                document.getElementById('loadingSection').classList.remove('show');
+                document.getElementById('resultSection').classList.add('show');
+                
+                document.getElementById('resultIcon').textContent = '❌';
+                document.getElementById('resultTitle').textContent = 'Connection Error';
+                document.getElementById('resultTitle').className = 'result-title result-positive';
+                document.getElementById('resultMessage').textContent = 
+                    'Unable to connect to the prediction server. Please ensure the backend is running on http://localhost:5000 and try again.';
+                
+                // Hide stats cards on error
+                document.querySelector('.result-stats').style.display = 'none';
+            }
+        }
+
+        function displayResult(result) {
+            const resultSection = document.getElementById('resultSection');
+            const resultIcon = document.getElementById('resultIcon');
+            const resultTitle = document.getElementById('resultTitle');
+            const resultMessage = document.getElementById('resultMessage');
+            const probabilityValue = document.getElementById('probabilityValue');
+            const riskLevelValue = document.getElementById('riskLevelValue');
+            const bmiValue = document.getElementById('bmiValue');
+
+            // Show result section
+            resultSection.classList.add('show');
+            document.querySelector('.result-stats').style.display = 'grid';
+
+            // Update icon and title
+            if (result.isDiabetic) {
+                resultIcon.textContent = '⚠️';
+                resultTitle.textContent = 'Higher Risk Detected';
+                resultTitle.className = 'result-title result-positive';
+            } else {
+                resultIcon.textContent = '✅';
+                resultTitle.textContent = 'Lower Risk Detected';
+                resultTitle.className = 'result-title result-negative';
+            }
+
+            // Update stats
+            probabilityValue.textContent = result.probability + '%';
+            riskLevelValue.textContent = result.riskLevel;
+            bmiValue.textContent = result.bmi;
+
+            // Set stat value colors based on risk
+            if (result.riskLevel === 'High') {
+                riskLevelValue.style.color = '#e74c3c';
+            } else if (result.riskLevel === 'Moderate') {
+                riskLevelValue.style.color = '#f39c12';
+            } else {
+                riskLevelValue.style.color = '#27ae60';
+            }
+
+            // Update message
+            resultMessage.textContent = result.message;
+        }
+
+        function resetForm() {
+            document.getElementById('diabetesForm').reset();
+            document.querySelector('.form-section').style.display = 'block';
+            document.getElementById('resultSection').classList.remove('show');
+            document.getElementById('loadingSection').classList.remove('show');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
